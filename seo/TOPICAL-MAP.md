@@ -2,7 +2,7 @@
 
 ## Core topics
 1. Dentist in West Roxbury, MA -> / (live)
-2. Dental implants in West Roxbury -> /dental-implants/ (live)
+2. ~~Dental implants~~ removed Nov 29, 2026 (not offered); /dental-implants/ 301 -> /restorative-dentistry/
 3. Invisalign in West Roxbury -> /invisalign/ (live)
 4. Emergency dentist in West Roxbury -> /dental-emergencies/ (live)
 5. Pediatric dentist in West Roxbury -> /pediatric-dentistry/ (live)
@@ -10,7 +10,7 @@
 ## Supporting pages
 | Topic | Search people type | Page URL | Status |
 |---|---|---|---|
-| Crowns and bridges | dental crowns West Roxbury, same day crowns | /dental-crowns-and-bridges/ | live |
+| Crowns and bridges | dental crowns West Roxbury (no same-day crowns: not offered) | /dental-crowns-and-bridges/ | live |
 | Cosmetic dentistry | cosmetic dentist West Roxbury, veneers, whitening | /cosmetic-dentistry/ | live |
 | Restorative dentistry | restorative dentist West Roxbury, fillings | /restorative-dentistry/ | live |
 | Preventative dentistry | preventive dentist West Roxbury, sealants, fluoride | /preventative-dentistry/ | live |

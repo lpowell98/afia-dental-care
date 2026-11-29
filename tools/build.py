@@ -21,7 +21,7 @@ URL = S["url"]
 
 PAGES = [  # slug, title (<60 chars), description (~140-160), indexable
     ("", "Dentist in West Roxbury, MA | Afia Dental",
-     "Family and cosmetic dentistry in West Roxbury for over 40 years. Same-day crowns, implants, Invisalign, kids' care and emergencies. Book online.", True),
+     "Family and cosmetic dentistry in West Roxbury for over 40 years. Crowns, Invisalign, kids' care and same-day emergencies. Book online.", True),
     ("privacy", "Privacy Policy | Afia Dental",
      "How the Afia Dental website handles visit statistics, online booking through Simplifeye and the information you share with our West Roxbury office.", True),
     ("terms", "Terms of Use | Afia Dental",
@@ -38,8 +38,10 @@ PAGES = [  # slug, title (<60 chars), description (~140-160), indexable
      "How Afia Dental may use and share your dental and health information, your rights under HIPAA, and how to contact our Privacy Officer or file a complaint.", True),
     ("nondiscrimination", "Nondiscrimination & Language Help | Afia Dental",
      "Afia Dental does not discriminate and offers free interpreters, language help and accessible formats. How to ask for help or file a grievance or complaint.", True),
-    ("our-dentists", "Our Dentists in West Roxbury, MA | Afia Dental",
-     "Meet owner Dr. Alla Edriss, DDS, and our West Roxbury dentists: Dr. Raza Baig, Dr. Eriselda Bano, Dr. Suky Sidhu and Dr. Natalie Sokoloff.", True),
+    ("our-dentists", "Our Team in West Roxbury, MA | Afia Dental",
+     "Meet the Afia Dental team in West Roxbury: owner and dentist Dr. Alla Edriss, DDS, and pediatric dentist Dr. Eriselda Bano.", True),
+    ("about", "About Us | Afia Dental, West Roxbury MA",
+     "Afia comes from the Arabic word for good health and well-being. Family dentistry in West Roxbury for over 40 years, formerly Parkway Dental.", True),
     ("404", "Page Not Found | Afia Dental",
      "This page doesn't exist. Visit the Afia Dental homepage, book online or call (617) 325-4100.", False),
 ]
@@ -49,6 +51,7 @@ PAGES = [  # slug, title (<60 chars), description (~140-160), indexable
 BAND_IMG = {
     "new-patients": ("cleanings", "Smiling patient with her hygienist and dentist during a check-up"),
     "our-dentists": ("family", "Two dental team members with a smiling young patient"),
+    "about": ("pediatric", "Smiling girl in the dental chair with her mother and dentist"),
     "contact": ("invisalign", "Patient talking with her dentist in a bright treatment room"),
 }
 
@@ -167,9 +170,8 @@ BAR = HEADER + """<main id="main" class="wrap doc">
 SHORT = {
     "dental-check-ups": "Exam, cleaning and oral cancer screening every six months.",
     "preventative-dentistry": "Fluoride, sealants and habits that stop problems early.",
-    "dental-crowns-and-bridges": "Most crowns fitted in a single visit.",
-    "restorative-dentistry": "Fillings, crowns, bridges, implants and dentures.",
-    "dental-implants": "Permanent replacements for missing teeth, including All-on-4®.",
+    "dental-crowns-and-bridges": "Crowns, bridges and fillings that look natural.",
+    "restorative-dentistry": "Fillings, crowns, bridges and dentures.",
     "invisalign": "Clear aligners that straighten teeth without metal braces.",
     "cosmetic-dentistry": "Whitening, veneers, bonding and smile makeovers.",
     "pediatric-dentistry": "Gentle visits for toddlers to teens, led by Dr. Bano.",

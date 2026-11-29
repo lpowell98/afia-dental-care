@@ -9,44 +9,6 @@ CALL = '<a href="tel:+16173254100">(617) 325-4100</a>'
 
 SERVICES = [
 {
- "slug": "dental-implants",
- "name": "Dental implants",
- "title": "Dental Implants in West Roxbury, MA | Afia Dental",
- "desc": "Replace missing teeth with dental implants in West Roxbury, MA: single implants, bridges and full-arch options like All-on-4®, with clear estimates and financing.",
- "img": "implants", "alt": "Gloved hands holding a model of an implant-supported denture",
- "lead": "Missing teeth can make eating, speaking and smiling harder. Dental implants are a permanent, natural-looking fix: they act as artificial roots that hold new teeth firmly in place, so they look, feel and work like your own.",
- "sections": [
-  ("The dental implant process", """
-<p>We take you through implant treatment one step at a time. It starts with an exam, X-rays and a conversation about your goals, costs and whether you’re a good candidate.</p>
-<p>To place the implant, we make a small opening in the gum and set the implant post into the jawbone, then close the gum around it. If needed, we fit a temporary tooth so you don’t have a gap while you heal.</p>
-<p>Over the next several weeks the implant fuses with the bone, a process called <strong>osseointegration</strong>. Once it’s solid, we attach an abutment and your final crown, bridge or denture. If the jawbone is thin, a bone graft or sinus lift may come first to make sure the implant lasts.</p>"""),
-  ("Single, multiple and full-arch implants", """
-<p>Every plan is built around your mouth. We replace a single tooth with one implant and a crown, several teeth with an implant-supported bridge, or a full arch with options like <strong>All-on-4®</strong>, where 4 implants anchor a fixed set of teeth.</p>
-<p>All-on-4® suits people with several missing, failing or badly damaged teeth, and denture wearers who want something that doesn’t slip. Some patients can leave with a full set of fixed teeth on the day of surgery; we’ll tell you if you qualify.</p>"""),
-  ("Benefits of dental implants", """
-<ul>
-<li><strong>Comfort that feels natural.</strong> Implants are anchored in bone, so they don’t shift or rub like dentures.</li>
-<li><strong>Eat and speak with confidence.</strong> Chew the foods you like without worrying about slipping teeth.</li>
-<li><strong>Long-lasting.</strong> With good care, implants can last decades, often a lifetime. No adhesives, no taking them out at night.</li>
-<li><strong>Protects your jaw.</strong> Implants stimulate the bone, which helps prevent the bone loss and shifting that follow a missing tooth.</li>
-<li><strong>Looks real.</strong> Crowns are color-matched to your teeth, so most people can’t tell the difference.</li>
-</ul>"""),
-  ("After your implant", """
-<p>Mild swelling, tenderness or a little bleeding is normal for a few days and usually eases with over-the-counter pain relief. Stick to soft foods for the first week. Dissolvable stitches usually fall out within 7–10&nbsp;days. We give you written aftercare instructions and you can call us with any questions.</p>"""),
-  ("Caring for your implants", """
-<p>Treat implants like natural teeth: brush twice a day, floss daily and keep up with check-ups and cleanings. If you have implant-supported dentures, take them out at night and soak them in a cleaning solution. A water flosser helps clean around the gumline.</p>"""),
- ],
- "faqs": [
-  ("How much do dental implants cost in West Roxbury?", "It depends on whether you need one implant, several, or a full arch like All-on-4®. We give you a personal estimate at your consultation and offer flexible financing."),
-  ("Who is a good candidate for dental implants?", "Most healthy adults. Good candidates have healthy gums, enough jawbone and no uncontrolled health conditions. If bone is thin, a bone graft can often make implants possible."),
-  ("Do dental implants hurt?", "Implants are placed with local anesthesia, so most people feel only pressure. Some soreness for a few days afterward is normal and easy to manage."),
-  ("How long does the implant process take?", "Usually 3 to 6&nbsp;months from placement to final crown, to give the implant time to fuse with the bone. Some patients qualify for same-day teeth with All-on-4®."),
-  ("What’s the difference between implants and dentures?", "Implants are fixed in place and work like natural teeth. Dentures are removable and can slip or affect speech. Many patients choose implants for comfort and stability."),
-  ("Do you offer financing for implants?", "Yes. We work with most dental insurance plans and offer payment options so you can start treatment sooner."),
- ],
- "related": ["dental-crowns-and-bridges", "tooth-extraction", "restorative-dentistry"],
-},
-{
  "slug": "invisalign",
  "name": "Invisalign®",
  "title": "Invisalign in West Roxbury, MA | Afia Dental",
@@ -118,14 +80,14 @@ SERVICES = [
  "slug": "dental-crowns-and-bridges",
  "name": "Crowns & bridges",
  "title": "Dental Crowns and Bridges in West Roxbury, MA | Afia Dental",
- "desc": "Dental crowns and bridges in West Roxbury, MA, including same-day crowns. Restore broken, decayed or missing teeth with natural-looking results.",
+ "desc": "Dental crowns and bridges in West Roxbury, MA. Restore broken, decayed or missing teeth with natural-looking results.",
  "img": "same-day-crowns", "alt": "Smiling patient as her dentist matches a tooth shade",
- "lead": "When a cavity is too large for a filling, or a tooth is cracked or broken, a crown (also called a cap) restores its strength, shape and look. A bridge uses crowns on neighboring teeth to replace a missing tooth. Most crowns are fitted in a single visit.",
+ "lead": "When a cavity is too large for a filling, or a tooth is cracked or broken, a crown (also called a cap) restores its strength, shape and look. A bridge uses crowns on neighboring teeth to replace a missing tooth.",
  "sections": [
   ("What a dental crown does", """
-<p>A crown is a custom cap that covers the whole tooth. It protects weak teeth from breaking, covers large fillings, finishes a tooth after a root canal and tops a dental implant. Crowns are shade-matched to your teeth, so they look natural.</p>"""),
+<p>A crown is a custom cap that covers the whole tooth. It protects weak teeth from breaking, covers large fillings, and finishes a tooth after a root canal. Crowns are shade-matched to your teeth, so they look natural.</p>"""),
   ("How bridges work with crowns", """
-<p>A bridge closes the gap left by a missing tooth. The teeth on either side are reshaped and capped with crowns, which hold a replacement tooth in between. Together they restore your bite and your smile. If you’d rather not reshape healthy teeth, a <a href="/dental-implants/">dental implant</a> may be the better choice.</p>"""),
+<p>A bridge closes the gap left by a missing tooth. The teeth on either side are reshaped and capped with crowns, which hold a replacement tooth in between. Together they restore your bite and your smile.</p>"""),
   ("Why patients get crowns", """
 <ul>
 <li>Protect a cracked or heavily filled tooth from breaking</li>
@@ -138,7 +100,7 @@ SERVICES = [
 <ul>
 <li><strong>Exam.</strong> We check the tooth and treat any decay or infection first. If an old crown needs replacing, we remove it.</li>
 <li><strong>Preparation.</strong> We numb the area and gently shape the tooth so the crown fits, then take a digital scan.</li>
-<li><strong>Fitting.</strong> With same-day crown technology, most crowns are made and fitted the same visit. If yours is made by a lab, you’ll wear a temporary crown until it’s ready. We check the fit and bite, then bond it in place.</li>
+<li><strong>Fitting.</strong> Your crown is made by a dental lab, and you’ll wear a temporary crown until it’s ready. At your next visit we check the fit and bite, then bond it in place.</li>
 </ul>"""),
  ],
  "faqs": [
@@ -146,9 +108,9 @@ SERVICES = [
   ("Will my crown look natural?", "Yes. We match the shade to your teeth, so modern crowns are hard to tell apart from natural ones."),
   ("How long do crowns last?", "Usually 5 to 15&nbsp;years or more, depending on the material and your habits. Regular check-ups help us spot wear early."),
   ("Does insurance cover crowns?", "Crowns that are part of treating decay or damage are often covered in part. The material affects cost, so we’ll review options and your coverage with you."),
-  ("What are the alternatives to a crown?", "For smaller damage, a filling, inlay or onlay may be enough. If a tooth can’t be saved, extraction followed by an implant or bridge may be best. We’ll go over the options."),
+  ("What are the alternatives to a crown?", "For smaller damage, a filling, inlay or onlay may be enough. If a tooth can’t be saved, extraction followed by a bridge or partial denture may be best. We’ll go over the options."),
  ],
- "related": ["dental-implants", "restorative-dentistry", "cosmetic-dentistry"],
+ "related": ["restorative-dentistry", "cosmetic-dentistry", "tooth-extraction"],
 },
 {
  "slug": "tooth-extraction",
@@ -170,16 +132,16 @@ SERVICES = [
   ("Aftercare and recovery", """
 <p>Eat soft foods like yogurt, mashed potatoes and smoothies for the first few days, and avoid hard, crunchy or spicy food. Don’t smoke, spit forcefully or drink through a straw, since these can dislodge the blood clot and cause a painful <strong>dry socket</strong>. Most people feel much better within a week. If dry socket does happen, call us and we’ll treat it quickly.</p>"""),
   ("Replacing the tooth", """
-<p>After healing, you can replace the tooth with a <a href="/dental-implants/">dental implant</a>, a <a href="/dental-crowns-and-bridges/">bridge</a> or a partial denture. Implants are the most stable, bridges restore function quickly, and partials are an affordable option for several missing teeth.</p>"""),
+<p>After healing, you can replace the tooth with a <a href="/dental-crowns-and-bridges/">bridge</a> or a partial denture. Bridges restore function quickly, and partials are an affordable option for several missing teeth.</p>"""),
  ],
  "faqs": [
   ("How long does recovery take?", "Most simple extractions heal in 3–5&nbsp;days. Surgical extractions, like wisdom teeth, can take 1–2&nbsp;weeks. Following the aftercare instructions speeds healing."),
   ("Is a tooth extraction painful?", "You won’t feel pain during the extraction because the area is numb, and sedation is available. Some soreness afterward is normal and manageable with over-the-counter pain relievers."),
   ("Do you do emergency extractions?", "Yes. For severe pain, swelling or infection, call (617) 325-4100 and we’ll do our best to see you the same day."),
   ("How much does an extraction cost?", "It depends on whether it’s simple or surgical. You’ll get a clear estimate before treatment. We accept most insurance plans and offer payment plans."),
-  ("Can I replace the tooth later?", "Yes. Once you’ve healed, we’ll review implants, bridges and partial dentures with you."),
+  ("Can I replace the tooth later?", "Yes. Once you’ve healed, we’ll review bridges and partial dentures with you."),
  ],
- "related": ["dental-emergencies", "dental-implants", "restorative-dentistry"],
+ "related": ["dental-emergencies", "restorative-dentistry", "dental-crowns-and-bridges"],
 },
 {
  "slug": "preventative-dentistry",
@@ -244,14 +206,14 @@ SERVICES = [
  "slug": "restorative-dentistry",
  "name": "Restorative dentistry",
  "title": "Restorative Dentistry in West Roxbury, MA | Afia Dental",
- "desc": "Tooth-colored fillings, crowns, bridges, implants and dentures in West Roxbury, MA. Repair damaged teeth and replace missing ones with natural-looking results.",
+ "desc": "Tooth-colored fillings, crowns, bridges and dentures in West Roxbury, MA. Repair damaged teeth and replace missing ones with natural-looking results.",
  "img": "same-day-crowns", "alt": "Smiling patient as her dentist matches a tooth shade",
- "lead": "A damaged or missing tooth makes everyday things like eating, speaking and smiling harder. Restorative dentistry repairs teeth, replaces what’s missing and brings your smile back to full function, from tooth-colored fillings to crowns, bridges, implants and dentures.",
+ "lead": "A damaged or missing tooth makes everyday things like eating, speaking and smiling harder. Restorative dentistry repairs teeth, replaces what’s missing and brings your smile back to full function, from tooth-colored fillings to crowns, bridges and dentures.",
  "sections": [
   ("Benefits of restorative dentistry", """
-<p>Fixing a tooth does more than repair the damage. They protect neighboring teeth, help prevent gum problems and lower the risk of bone loss. A <a href="/dental-crowns-and-bridges/">crown</a> keeps a weak tooth from breaking; an <a href="/dental-implants/">implant</a> keeps the jawbone strong and stops teeth from drifting. Treating problems early means fewer complications and more comfortable chewing.</p>"""),
+<p>Fixing a tooth does more than repair the damage. They protect neighboring teeth, help prevent gum problems and lower the risk of bone loss. A <a href="/dental-crowns-and-bridges/">crown</a> keeps a weak tooth from breaking; a bridge or partial denture fills a gap and stops teeth from drifting. Treating problems early means fewer complications and more comfortable chewing.</p>"""),
   ("Fillings or crowns: what’s the difference?", """
-<p><strong>Fillings</strong> are done in one visit, right in your mouth, with tooth-colored material. <strong>Crowns, inlays, onlays and veneers</strong> are shaped to fit your tooth, then bonded in place, and are best for larger damage. Bridges, implants and dentures replace missing teeth. Your dentist will recommend what fits your tooth and your budget.</p>"""),
+<p><strong>Fillings</strong> are placed right in your mouth with tooth-colored material. <strong>Crowns, inlays, onlays and veneers</strong> are shaped to fit your tooth, then bonded in place, and are best for larger damage. Bridges and dentures replace missing teeth. Your dentist will recommend what fits your tooth and your budget.</p>"""),
   ("Care for every age", """
 <ul>
 <li><strong>Children and teens:</strong> repairs that protect developing teeth and allow for growth.</li>
@@ -262,13 +224,13 @@ SERVICES = [
  ],
  "faqs": [
   ("What’s the most common repair?", "Tooth-colored fillings for cavities. Larger damage usually needs an inlay, onlay or crown."),
-  ("How do I replace a missing tooth?", "With an implant, a bridge or a partial denture. We’ll compare cost, comfort and how long each lasts for your situation."),
+  ("How do I replace a missing tooth?", "With a bridge or a partial denture. We’ll compare cost, comfort and how long each lasts for your situation."),
   ("Are tooth-colored fillings as strong as silver ones?", "Modern composite fillings are strong and durable for most teeth, and they bond to the tooth and blend in."),
   ("Does insurance cover restorative work?", "Most plans cover part of fillings, crowns and bridges. We’ll check your benefits and offer payment options for the rest."),
-  ("Can I get a crown in one visit?", "Usually, yes. Most crowns are fitted in a single visit. See <a href=\"/dental-crowns-and-bridges/\">crowns and bridges</a>."),
-  ("Do you make dentures?", "Yes. We make full and partial dentures here, and we’ll compare them with implants and bridges so you can choose what fits your mouth and budget."),
+  ("How many visits does a crown take?", "Usually two: one to prepare the tooth and fit a temporary crown, and one to place your permanent crown from the lab. See <a href=\"/dental-crowns-and-bridges/\">crowns and bridges</a>."),
+  ("Do you make dentures?", "Yes. We make full and partial dentures here, and we’ll compare them with bridges so you can choose what fits your mouth and budget."),
  ],
- "related": ["dental-crowns-and-bridges", "dental-implants", "tooth-extraction"],
+ "related": ["dental-crowns-and-bridges", "tooth-extraction", "preventative-dentistry"],
 },
 {
  "slug": "pediatric-dentistry",
@@ -328,8 +290,8 @@ SERVICES = [
 <p>We start with a quick exam to find the cause, then relieve the pain and stabilize the problem.</p>
 <ul>
 <li><strong>Toothaches and infections:</strong> antibiotics if needed, and treatment such as a root canal or <a href="/tooth-extraction/">extraction</a> to remove the source.</li>
-<li><strong>Broken or knocked-out teeth:</strong> repair with bonding or a <a href="/dental-crowns-and-bridges/">crown</a>, or replacement with an <a href="/dental-implants/">implant</a> or bridge.</li>
-<li><strong>Lost fillings or crowns:</strong> replaced or repaired the same day.</li>
+<li><strong>Broken or knocked-out teeth:</strong> repair with bonding or a <a href="/dental-crowns-and-bridges/">crown</a>, or replacement with a bridge.</li>
+<li><strong>Lost fillings or crowns:</strong> repaired or replaced.</li>
 </ul>"""),
  ],
  "faqs": [

@@ -14,7 +14,6 @@
 /dentures-and-partial-dentures/ /restorative-dentistry/ 301
 /dentures-and-partial-dentures  /restorative-dentistry/ 301
 # Service pages kept their old URLs; add the no-slash versions
-/dental-implants         /dental-implants/        301
 /invisalign              /invisalign/             301
 /cosmetic-dentistry      /cosmetic-dentistry/     301
 /dental-crowns-and-bridges /dental-crowns-and-bridges/ 301
@@ -28,3 +27,9 @@
 /terms                   /terms/      301
 /disclaimer              /disclaimer/ 301
 /accessibility           /accessibility/ 301
+# Implants no longer offered (Nov 29, 2026)
+/dental-implants/        /restorative-dentistry/  301
+/dental-implants         /restorative-dentistry/  301
+/about-us/               /about/      301
+/about-us                /about/      301
+/about                   /about/      301
