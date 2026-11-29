@@ -23,8 +23,8 @@
   --ease:cubic-bezier(.2,.7,.2,1);
   --sec:clamp(64px,6.5vw,104px);
 }
-/* always dark, whatever the device setting */
-:root{--ground:#0F1C1A; --surface:#172926; --surface-2:#1F3531; --ink:#E8F0ED; --ink-soft:#A8BDB7; color-scheme:dark}
+/* Light theme, Cream & Sand (Nov 29, 2026): cream page, white cards, sand bands in place of the green */
+:root{--ground:#FBF7F0; --surface:#FFFFFF; --surface-2:#F3EBDD; --ink:#14302B; --ink-soft:#4F5F58; color-scheme:light}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -552,3 +552,20 @@ html:not(.js) .map-box{display:none}
   .about-photo{grid-column:2}
   .about-text{grid-column:4;grid-row:1/3;justify-self:start}
 }
+/* Cream & Sand: sand bands (header, page bands, footer) use dark ink; teal CTA band keeps light text */
+body::before,.btn.dark,.hero,.about,.index button.on,.index button:hover,.qs details[open],footer,.bar,.svc-hero,.pg-cta,.pg-band{--deep:#EDE2CF; --on-deep:#1E3A35; --gold-soft:#8A6424}
+.bar{--deep:#FFFFFF; border-bottom:1px solid #E6DAC6}
+footer{--deep:#E6D8C1}
+.pg-band .open-line{color:#7A5718}
+.btn.ghost,.book-actions .btn.ghost{box-shadow:inset 0 0 0 2px rgba(30,58,53,.45)}
+.btn.ghost:hover,.book-actions .btn.ghost:hover,.menu-btn:hover,.menu-btn[aria-expanded="true"]{background:rgba(30,58,53,.08)}
+.mnav{border-top-color:rgba(30,58,53,.15)} .mnav nav a{border-bottom-color:rgba(30,58,53,.12)}
+.btn:hover{background:#E3BE7C}
+.foot-cta{--on-deep:#F1F5F3}
+.foot-last-band{background:#DCCBAF}
+.hero-bar > *{color:#1E3A35}
+.hero-bar > :nth-child(1){background:#FFFFFF}
+.hero-bar > :nth-child(2){background:#F6EEE0}
+.hero-bar > :nth-child(3){background:#E4D5BB}
+.hero-bar strong em{color:#7A5718}
+.hero h1 .kicker{color:#6E4E14}
