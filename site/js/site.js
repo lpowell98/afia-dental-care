@@ -9,7 +9,7 @@
   setTimeout(function(){els.forEach(show)},2500);
 
   /* open-now status from real hours, Boston time */
-  var H={0:null,1:[9,17],2:[9,17],3:[9,17],4:[9,17],5:[9,17],6:null};
+  var H={0:null,1:null,2:[8,17],3:null,4:[8,17],5:[8,17],6:[8,15]};
   var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
   function fmt(h){return (h>12?h-12:h)+(h>=12?' pm':' am')}
   function tick(){
@@ -17,9 +17,9 @@
       var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
       var g=function(t){return (p.find(function(x){return x.type===t})||{}).value};
       var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),h=+g('hour')%24,m=+g('minute'),t=h+m/60;
-      var key=d===0?'0':d===6?'6':'1';
+      var key=!H[d]?'x':d===6?'6':'w';
       document.querySelectorAll('#hours [data-d],#foot-hours [data-d]').forEach(function(e){e.classList.toggle('today',e.getAttribute('data-d')===key)});
-      document.querySelectorAll('[data-day]').forEach(function(e){var on=e.getAttribute('data-day')===String(d);e.classList.toggle('today',on);if(on)e.setAttribute('aria-current','date');else e.removeAttribute('aria-current')});
+      document.querySelectorAll('[data-day]').forEach(function(e){var on=e.getAttribute('data-day').split(' ').indexOf(String(d))>-1;e.classList.toggle('today',on);if(on)e.setAttribute('aria-current','date');else e.removeAttribute('aria-current')});
       var now=document.getElementById('now'),next=document.getElementById('next'),dot=document.getElementById('dot');
       var today=H[d],st=document.getElementById('open-status');
       if(st){st.textContent=(today&&t>=today[0]&&t<today[1])?'Open now, until '+fmt(today[1])+' today':'Closed now'}

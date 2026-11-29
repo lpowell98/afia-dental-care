@@ -569,3 +569,14 @@ footer{--deep:#E6D8C1}
 .hero-bar > :nth-child(3){background:#E4D5BB}
 .hero-bar strong em{color:#7A5718}
 .hero h1 .kicker{color:#6E4E14}
+
+/* Contact hours: week at a glance (Nov 29, 2026) */
+.week{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.week li{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 2px 16px;text-align:center;background:#fff;border:1px solid #E6DAC6;border-radius:10px 10px 22px 22px/10px 10px 16px 16px}
+.week b{font-size:17px;font-weight:600}
+.week span{font-size:13px;line-height:1.25;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.week li.on{background:#1E3A35;border-color:#1E3A35;color:#fff}
+.week li.on span{color:#EBD3A6}
+.week li.today{outline:3px solid var(--gold);outline-offset:-3px}
+.week + .sr + .c-note,.week ~ .c-note{margin-top:14px}
+@media (max-width:420px){.week{grid-template-columns:repeat(4,minmax(0,1fr))}}

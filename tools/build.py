@@ -223,7 +223,7 @@ def service_body(sv):
 <p>New patients: <strong>$139</strong> exam, cleaning and 4 digital X-rays. Emergency exam <strong>$59</strong>.</p>
 <a class="btn" href="/#book" data-book>Request an appointment</a>
 <a class="side-tel" href="tel:+16173254100">(617) 325-4100</a>
-<p class="side-small">Mon–Fri 9–5 · Sat by request · Sun closed<br>1208B VFW Parkway, Suite 307, West Roxbury<br><a href="/contact/#map">Map and directions</a></p>
+<p class="side-small">Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed<br>1208B VFW Parkway, Suite 307, West Roxbury<br><a href="/contact/#map">Map and directions</a></p>
 </div></div>
 </div>
 <section class="wrap svc-related" aria-labelledby="rel-h"><h2 id="rel-h">Related services</h2><div class="tiles rel">{rel}</div></section>
@@ -285,7 +285,7 @@ def build():
     (OUT / "llms.txt").write_text(
         f"# {S['name']}\n\n> {S['description']}\n\n"
         f"- Address: {a['streetAddress']}, {a['addressLocality']}, {a['addressRegion']} {a['postalCode']} (Ingleside Mall)\n"
-        f"- Phone: {S['phoneDisplay']}\n- Hours: Mon-Fri 9 am-5 pm, Saturday by request, Sun closed\n"
+        f"- Phone: {S['phoneDisplay']}\n- Hours: Tue, Thu, Fri 8 am-5 pm; Sat 8 am-3 pm; closed Sun, Mon, Wed\n"
         f"- New-patient visit $139 (exam, cleaning, 4 digital X-rays); emergency exam $59\n"
         f"- Dentists: " + "; ".join(f"{d['name']} ({d['focus'].lower()})" for d in S["dentists"]) + "\n"
         f"- Book online: {URL}/#book\n\n## Pages\n\n"
