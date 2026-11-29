@@ -14,7 +14,7 @@
 - Booking: Simplifeye self-scheduler (widget key IrHKYGy15IWvHMTRuLTQFkmMl23qGrJ). No booking forms on the site (HIPAA).
 
 ## Dentists (as shown on the site)
-- Dr. Alla Edriss, DDS — owner and primary dentist; general and family [school and credentials to confirm; photo is an AE monogram placeholder]
+- Dr. Alla Edriss, DDS — dentist (do not call her the owner on the site, Nov 29 2026); general and family [school and credentials to confirm; photo is an AE monogram placeholder]
 - Dr. Eriselda Bano — pediatric
 
 ## Verifiable facts to state exactly (client confirmed Nov 2026)

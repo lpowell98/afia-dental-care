@@ -595,3 +595,8 @@ footer{--deep:#E6D8C1}
 .ab-list{margin:0;padding:0;list-style:none;display:grid;gap:14px}
 .ab-list li{padding:16px 20px;background:#fff;border-radius:8px}
 @media (max-width:800px){.ab-name,.ab-two{grid-template-columns:1fr}}
+
+/* 8 insurance plans (Nov 29, 2026): 4 per row on wider screens */
+.np-pay .plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;margin-inline:auto!important}
+.np-pay .plans li{min-width:0;padding:12px 10px;font-size:16px}
+@media (min-width:721px){.np-pay .plans{grid-template-columns:repeat(4,minmax(0,1fr))}}

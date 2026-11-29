@@ -41,8 +41,9 @@
   tick();setInterval(tick,60000);
 
   /* dentist index with preview */
-  var bios=['Dr. Edriss, the owner and primary dentist, leads family care from check-ups and cleanings to fillings and crowns.',
-    'Dr. Bano brings warmth and patience to every child\'s visit, so first trips to the dentist build trust instead of fear.'];
+  var bios=['Dr. Edriss provides family care from check-ups and cleanings to fillings and crowns.',
+    'Dr. Bano brings warmth and patience to every child\'s visit, so first trips to the dentist build trust instead of fear.',
+    'We’re welcoming another dentist to Afia Dental. Check back soon to meet them.'];
   var btns=[].slice.call(document.querySelectorAll('#index button')),imgs=[].slice.call(document.querySelectorAll('.frame img')),bio=document.getElementById('bio');
   function pick(i){btns.forEach(function(b,j){b.classList.toggle('on',j===i)});imgs.forEach(function(m,j){m.classList.toggle('on',j===i)});bio.textContent=bios[i]}
   btns.forEach(function(b,i){b.addEventListener('mouseenter',function(){pick(i)});b.addEventListener('focus',function(){pick(i)});b.addEventListener('click',function(){pick(i)})});
