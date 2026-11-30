@@ -22,7 +22,12 @@
 - Service pages keep the old Parkway Dental URLs so old links and rankings carry over.
 - Service copy lives in src/services.py; rebuild with tools/build.py.
 
+| New patients | new patient dentist West Roxbury, $99 new patient special, dentist that takes MassHealth | /new-patients/ | live |
+| About | Afia Dental, Parkway Dental West Roxbury | /about/ | live (Nov 29, 2026) |
+
+## Notes (Nov 29, 2026)
+- Homepage H1 is now the slogan "Good health starts with your smile."; "Dentist in West Roxbury, MA" sits in the kicker above it and in the page title. Watch homepage rankings for "dentist West Roxbury"; if they slip, work the phrase back into the H1.
+
 ## Next pages to consider
 - /teeth-whitening/ (old URL currently redirects to /cosmetic-dentistry/)
 - /dentures-and-partial-dentures/ (redirects to /restorative-dentistry/)
-- /new-patients/ (insurance, forms, first-visit details)
