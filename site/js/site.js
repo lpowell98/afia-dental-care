@@ -56,11 +56,19 @@
   var mb=document.querySelector('.menu-btn'),mn=document.getElementById('mnav');
   if(mb&&mn){
     function setMenu(open){mn.hidden=!open;mb.setAttribute('aria-expanded',open);mb.textContent=open?'Close':'Menu'}
-    mb.addEventListener('click',function(){setMenu(mn.hidden);if(!mn.hidden){var f=mn.querySelector('a');f&&f.focus()}});
+    mb.addEventListener('click',function(){setMenu(mn.hidden);if(!mn.hidden){var f=mn.querySelector('summary,a');f&&f.focus()}});
     mn.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!mn.hidden){setMenu(false);mb.focus()}});
     window.matchMedia('(min-width:1101px)').addEventListener('change',function(m){if(m.matches)setMenu(false)});
   }
+
+  /* header dropdowns: click/tap to open, Escape or outside click to close */
+  var nds=[].slice.call(document.querySelectorAll('.nd-btn'));
+  function closeNd(except){nds.forEach(function(b){if(b!==except)b.setAttribute('aria-expanded','false')})}
+  nds.forEach(function(b){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';closeNd(b);b.setAttribute('aria-expanded',String(!o))})});
+  document.addEventListener('click',function(e){if(!e.target.closest('.nd'))closeNd()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){var open=nds.filter(function(b){return b.getAttribute('aria-expanded')==='true'})[0];if(open){closeNd();open.focus()}}});
+  document.addEventListener('focusin',function(e){if(!e.target.closest('.nd'))closeNd()});
 
   /* contact map: Google Maps loads only when the visitor taps "Show map" (no Google cookies before that) */
   var mapBtn=document.querySelector('[data-map]');

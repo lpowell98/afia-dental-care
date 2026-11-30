@@ -615,3 +615,27 @@ footer{--deep:#E6D8C1}
 .foot-cta{padding-block:clamp(22px,2.2vw,32px)}
 .foot-cta p{font-size:clamp(1.75rem,1.2rem + 2.2vw,3rem)}
 .foot-cta .btn{min-height:52px;font-size:var(--step-body)}
+
+/* Header dropdowns, option B (Nov 29, 2026) */
+.top nav{align-items:center}
+.nd{position:relative}
+.nd-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;opacity:.88;cursor:pointer;white-space:nowrap}
+.nd-btn::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.nd-btn:hover,.nd-btn[aria-expanded="true"]{opacity:1}
+.nd-btn[aria-expanded="true"]::after{transform:translateY(1px) rotate(225deg)}
+.nd-menu{display:none;position:absolute;top:100%;left:-14px;z-index:40;min-width:240px;padding:10px;margin-top:6px;background:#fff;color:#14302B;border:1px solid #E6DAC6;border-radius:10px;box-shadow:0 12px 28px rgba(20,48,43,.12)}
+.nd-menu::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.nd:hover .nd-menu,.nd-btn[aria-expanded="true"]+.nd-menu{display:block}
+.top nav .nd-menu a{display:block;padding:9px 12px;border-radius:6px;opacity:1;white-space:nowrap}
+.top nav .nd-menu a:hover,.top nav .nd-menu a:focus-visible{background:#F3EBDD;text-decoration:none}
+.nd-menu a.em{color:#7A5718;font-weight:600}
+.top nav > a{display:inline-flex;align-items:center;min-height:44px}
+/* phone menu groups */
+.mgrp{border-bottom:1px solid rgba(30,58,53,.12)}
+.mgrp summary{display:flex;justify-content:space-between;align-items:center;padding:14px 0;font-size:20px;font-weight:500;cursor:pointer;list-style:none}
+.mgrp summary::-webkit-details-marker{display:none}
+.mgrp summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:6px;transition:transform .2s}
+.mgrp[open] summary::after{transform:rotate(225deg)}
+.mgrp div{display:flex;flex-direction:column;padding:0 0 10px 14px}
+.mnav nav .mgrp a{padding:10px 0;font-size:17px;border-bottom:0}
+.mgrp a.em{color:#7A5718;font-weight:600}
