@@ -290,17 +290,58 @@ def build():
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{page_url(s)}</loc><lastmod>{UPDATED_ISO}</lastmod></url>\n" for s, *_ in idx)
         + "</urlset>\n")
-    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {URL}/sitemap.xml\n")
+    # Content signals (contentsignals.org): allow search and AI answers. ai-train left unset on purpose.
+    (OUT / "robots.txt").write_text(f"User-agent: *\nContent-Signal: search=yes, ai-input=yes\nAllow: /\n\nSitemap: {URL}/sitemap.xml\n")
     a = S["address"]
-    (OUT / "llms.txt").write_text(
-        f"# {S['name']}\n\n> {S['description']}\n\n"
+    legal = {"privacy", "terms", "disclaimer", "accessibility", "notice-of-privacy-practices", "nondiscrimination"}
+    link = lambda s, t, d: f"- [{t.split(' | ')[0]}]({page_url(s)}): {d}\n"
+    head_txt = (f"# {S['name']}\n\n> {S['description']}\n\n"
         f"- Address: {a['streetAddress']}, {a['addressLocality']}, {a['addressRegion']} {a['postalCode']} (Ingleside Mall)\n"
+        f"- Areas served: {', '.join(x.split(',')[0] for x in S['areaServed'])}\n"
         f"- Phone: {S['phoneDisplay']}\n- Hours: Tue, Thu, Fri 8 am-5 pm; Sat 8 am-3 pm; closed Sun, Mon, Wed\n"
         f"- New-patient visit $99 (exam, cleaning, 4 digital X-rays); emergency exam $59\n"
         f"- Dentists: " + "; ".join(f"{d['name']} ({d['focus'].lower()})" for d in S["dentists"]) + "\n"
-        f"- Book online: {URL}/#book\n\n## Pages\n\n"
-        + "".join(f"- [{t.split(' | ')[0]}]({page_url(s)}): {d}\n" for s, t, d, _ in idx))
+        f"- Book online: {URL}/#book\n")
+    (OUT / "llms.txt").write_text(
+        head_txt + f"- Full text of every page: {URL}/llms-full.txt\n\n## Pages\n\n"
+        + "".join(link(s, t, d) for s, t, d, _ in idx if s not in legal and s not in SVC)
+        + "\n## Services\n\n" + "".join(link(s, t, d) for s, t, d, _ in idx if s in SVC)
+        + "\n## Optional\n\n" + "".join(link(s, t, d) for s, t, d, _ in idx if s in legal))
+    # llms-full.txt: plain text of each indexable page's <main>, taken from the built HTML
+    full = [head_txt]
+    for s, t, d, _ in idx:
+        built = (OUT / ("index.html" if s == "" else f"{s}/index.html")).read_text()
+        full.append(f"\n\n---\n\n# {t.split(' | ')[0]}\n\nURL: {page_url(s)}\n\n{main_text(built)}\n")
+    (OUT / "llms-full.txt").write_text("".join(full))
     print("built", len(allp), "pages, version", ver)
+
+
+def main_text(page):
+    """Plain text of <main>: headings as #, list items as -, links kept as text, scripts/forms dropped."""
+    from html.parser import HTMLParser
+    # From the first <h1> or <main> (homepage hero sits above <main>) to </main>
+    m = re.search(r"(?:<h1\b|<main\b).*?</main>", page, re.S)
+
+    class P(HTMLParser):
+        skip_tags = {"script", "style", "svg", "noscript", "dialog", "button", "template"}
+        blocks = {"p", "div", "section", "li", "h1", "h2", "h3", "h4", "h5", "tr", "dt", "dd", "br", "summary", "details", "table", "ul", "ol", "address"}
+        def __init__(s):
+            super().__init__(); s.out, s.skip = [], 0
+        def handle_starttag(s, tag, attrs):
+            if tag in s.skip_tags: s.skip += 1
+            elif not s.skip and tag in ("a", "small", "span"): s.out.append(" ")
+            elif not s.skip and tag in s.blocks:
+                s.out.append("\n" + ("#" * int(tag[1]) + " " if tag[0] == "h" and tag[1:].isdigit() else "- " if tag == "li" else ""))
+        def handle_endtag(s, tag):
+            if tag in s.skip_tags: s.skip = max(0, s.skip - 1)
+            elif not s.skip and tag == "small": s.out.append(" ·")
+            elif not s.skip and tag in s.blocks: s.out.append("\n")
+        def handle_data(s, data):
+            if not s.skip: s.out.append(data)
+    p = P(); p.feed(m.group(0) if m else page)
+    lines = [re.sub(r"[ \t\r\f\v]+", " ", ln).strip() for ln in "".join(p.out).split("\n")]
+    lines = [ln for ln in lines if ln and ln not in ("-", "#")]
+    return "\n\n".join(ln for i, ln in enumerate(lines) if i == 0 or ln != lines[i - 1])
 
 
 if __name__ == "__main__":
