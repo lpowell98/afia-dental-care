@@ -667,3 +667,5 @@ footer{--deep:#E6D8C1}
 .stage-p:nth-child(2){--sc:#E4D5BB;--si:#14302B}
 .stage-p:nth-child(3){--sc:#EDE2CF;--si:#14302B}
 .stage-p:nth-child(4){--sc:#F6EEE0;--si:#14302B}
+/* Tighter space under the homepage strip (Nov 29, 2026) */
+.intro{padding-block:clamp(32px,3.5vw,56px)}
