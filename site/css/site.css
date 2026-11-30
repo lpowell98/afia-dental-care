@@ -607,3 +607,6 @@ footer{--deep:#E6D8C1}
 /* Gold outline on every curved photo crop (Nov 29, 2026) */
 .smile-img,.frame,.doc-photo,.about-photo{border:2px solid var(--gold)}
 .index .inl,.thumb{border:1px solid var(--gold)}
+/* Spacing tweaks (Nov 29, 2026) */
+.np-pay .plans-note{margin-top:24px!important}
+@media (min-width:901px){section[aria-labelledby="c-hours"]{padding-left:clamp(24px,3vw,48px)}}
