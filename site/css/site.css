@@ -570,16 +570,6 @@ footer{--deep:#E6D8C1}
 .hero-bar strong em{color:#7A5718}
 .hero h1 .kicker{color:#6E4E14}
 
-/* Contact hours: week at a glance (Nov 29, 2026) */
-.week{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
-.week li{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 2px 16px;text-align:center;background:#fff;border:1px solid #E6DAC6;border-radius:10px 10px 22px 22px/10px 10px 16px 16px}
-.week b{font-size:17px;font-weight:600}
-.week span{font-size:13px;line-height:1.25;color:var(--ink-soft);font-variant-numeric:tabular-nums}
-.week li.on{background:#1E3A35;border-color:#1E3A35;color:#fff}
-.week li.on span{color:#EBD3A6}
-.week li.today{outline:3px solid var(--gold);outline-offset:-3px}
-.week + .sr + .c-note,.week ~ .c-note{margin-top:14px}
-@media (max-width:420px){.week{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
 /* 5 service tiles after implants removed (Nov 29, 2026) */
 @media (min-width:1001px){.tiles:not(.rel){grid-template-columns:repeat(5,1fr)}}
@@ -600,3 +590,17 @@ footer{--deep:#E6D8C1}
 .np-pay .plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;margin-inline:auto!important}
 .np-pay .plans li{min-width:0;padding:12px 10px;font-size:16px}
 @media (min-width:721px){.np-pay .plans{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* Business hours, one row per day (Nov 29, 2026) */
+.bh{margin:0;display:grid;gap:10px}
+.bh div{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:16px;align-items:baseline}
+.bh dt{font-weight:600}
+.bh dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bh abbr{text-decoration:none}
+.bh .today dt{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px}
+.bh .today dd{font-weight:600}
+.bh-contact{gap:14px;font-size:var(--step-body)}
+.bh-foot{gap:8px;font-size:15px}
+.bh-foot div{grid-template-columns:3em minmax(0,1fr);gap:12px}
+.bh-foot .today{text-decoration:none;opacity:1}
+.bh-contact + .c-note{margin-top:20px}
