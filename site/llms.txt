@@ -3,25 +3,24 @@
 > Family and cosmetic dentistry in West Roxbury, MA. Cleanings, crowns, Invisalign, pediatric care and same-day emergencies.
 
 - Address: 1208B VFW Parkway, Suite 307, West Roxbury, MA 02132 (Ingleside Mall)
+- Areas served: West Roxbury, Roslindale, Dedham, Needham, Hyde Park, Boston
 - Phone: (617) 325-4100
 - Hours: Tue, Thu, Fri 8 am-5 pm; Sat 8 am-3 pm; closed Sun, Mon, Wed
 - New-patient visit $99 (exam, cleaning, 4 digital X-rays); emergency exam $59
 - Dentists: Dr. Alla Edriss, DDS (general and family dentistry); Dr. Eriselda Bano (pediatric dentistry)
 - Book online: https://afiadentalcare.com/#book
+- Full text of every page: https://afiadentalcare.com/llms-full.txt
 
 ## Pages
 
 - [Dentist in West Roxbury, MA](https://afiadentalcare.com/): Family and cosmetic dentistry in West Roxbury, MA, open Saturdays. Crowns, Invisalign, kids' care and same-day emergencies. Book online.
-- [Privacy Policy](https://afiadentalcare.com/privacy/): How the Afia Dental website handles visit statistics, online booking through Simplifeye and the information you share with our West Roxbury office.
-- [Terms of Use](https://afiadentalcare.com/terms/): Terms for using afiadentalcare.com, including site information, online booking through Simplifeye, links to other sites and Massachusetts governing law.
-- [Disclaimer](https://afiadentalcare.com/disclaimer/): The Afia Dental website offers general dental information, not a diagnosis. Call (617) 325-4100 for urgent problems or 911 for emergencies.
-- [Accessibility](https://afiadentalcare.com/accessibility/): Afia Dental aims to meet WCAG 2.1 AA on afiadentalcare.com. Call (617) 325-4100 for help booking or to report an accessibility problem.
 - [Contact & Directions](https://afiadentalcare.com/contact/): Call (617) 325-4100, book online or visit Afia Dental at 1208B VFW Parkway, Suite 307 in the Ingleside Mall, West Roxbury. Hours, parking and directions.
 - [New Patients](https://afiadentalcare.com/new-patients/): New to Afia Dental? Your $99 first visit includes an exam, cleaning and 4 digital X-rays. What to bring, insurance and payment options in West Roxbury.
-- [Notice of Privacy Practices](https://afiadentalcare.com/notice-of-privacy-practices/): How Afia Dental may use and share your dental and health information, your rights under HIPAA, and how to contact our Privacy Officer or file a complaint.
-- [Nondiscrimination & Language Help](https://afiadentalcare.com/nondiscrimination/): Afia Dental does not discriminate and offers free interpreters, language help and accessible formats. How to ask for help or file a grievance or complaint.
 - [Our Team in West Roxbury, MA](https://afiadentalcare.com/our-dentists/): Meet the Afia Dental team in West Roxbury: Dr. Alla Edriss, DDS, and pediatric dentist Dr. Eriselda Bano.
 - [About Us](https://afiadentalcare.com/about/): Afia comes from the Arabic word for good health and well-being. Family dentistry in West Roxbury, formerly Parkway Dental.
+
+## Services
+
 - [Invisalign in West Roxbury, MA](https://afiadentalcare.com/invisalign/): Straighten your teeth with Invisalign® clear aligners in West Roxbury, MA. Discreet, removable and comfortable, for adults and teens. Call (617) 325-4100.
 - [Cosmetic Dentistry in West Roxbury, MA](https://afiadentalcare.com/cosmetic-dentistry/): Teeth whitening, veneers, bonding, Invisalign® and natural-looking crowns in West Roxbury, MA. A small touch-up or a full smile makeover, planned around you.
 - [Dental Crowns and Bridges in West Roxbury, MA](https://afiadentalcare.com/dental-crowns-and-bridges/): Dental crowns and bridges in West Roxbury, MA. Restore broken, decayed or missing teeth with natural-looking results.
@@ -31,3 +30,12 @@
 - [Restorative Dentistry in West Roxbury, MA](https://afiadentalcare.com/restorative-dentistry/): Tooth-colored fillings, crowns, bridges and dentures in West Roxbury, MA. Repair damaged teeth and replace missing ones with natural-looking results.
 - [Pediatric Dentistry in West Roxbury, MA](https://afiadentalcare.com/pediatric-dentistry/): Gentle children’s dentistry in West Roxbury, MA with Dr. Eriselda Bano: first visits, cleanings, fluoride, sealants, fillings and kids’ emergencies.
 - [Emergency Dentist in West Roxbury, MA](https://afiadentalcare.com/dental-emergencies/): Severe toothache, broken or knocked-out tooth? Same-day emergency dental care in West Roxbury, MA. $59 emergency exam. Call (617) 325-4100 now.
+
+## Optional
+
+- [Privacy Policy](https://afiadentalcare.com/privacy/): How the Afia Dental website handles visit statistics, online booking through Simplifeye and the information you share with our West Roxbury office.
+- [Terms of Use](https://afiadentalcare.com/terms/): Terms for using afiadentalcare.com, including site information, online booking through Simplifeye, links to other sites and Massachusetts governing law.
+- [Disclaimer](https://afiadentalcare.com/disclaimer/): The Afia Dental website offers general dental information, not a diagnosis. Call (617) 325-4100 for urgent problems or 911 for emergencies.
+- [Accessibility](https://afiadentalcare.com/accessibility/): Afia Dental aims to meet WCAG 2.1 AA on afiadentalcare.com. Call (617) 325-4100 for help booking or to report an accessibility problem.
+- [Notice of Privacy Practices](https://afiadentalcare.com/notice-of-privacy-practices/): How Afia Dental may use and share your dental and health information, your rights under HIPAA, and how to contact our Privacy Officer or file a complaint.
+- [Nondiscrimination & Language Help](https://afiadentalcare.com/nondiscrimination/): Afia Dental does not discriminate and offers free interpreters, language help and accessible formats. How to ask for help or file a grievance or complaint.
