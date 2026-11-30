@@ -604,3 +604,6 @@ footer{--deep:#E6D8C1}
 .bh-foot div{grid-template-columns:3em minmax(0,1fr);gap:12px}
 .bh-foot .today{text-decoration:none;opacity:1}
 .bh-contact + .c-note{margin-top:20px}
+/* Gold outline on every curved photo crop (Nov 29, 2026) */
+.smile-img,.frame,.doc-photo,.about-photo{border:2px solid var(--gold)}
+.index .inl,.thumb{border:1px solid var(--gold)}
