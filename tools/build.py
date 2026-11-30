@@ -21,7 +21,7 @@ URL = S["url"]
 
 PAGES = [  # slug, title (<60 chars), description (~140-160), indexable
     ("", "Dentist in West Roxbury, MA | Afia Dental",
-     "Family and cosmetic dentistry in West Roxbury for over 40 years. Crowns, Invisalign, kids' care and same-day emergencies. Book online.", True),
+     "Family and cosmetic dentistry in West Roxbury, MA, open Saturdays. Crowns, Invisalign, kids' care and same-day emergencies. Book online.", True),
     ("privacy", "Privacy Policy | Afia Dental",
      "How the Afia Dental website handles visit statistics, online booking through Simplifeye and the information you share with our West Roxbury office.", True),
     ("terms", "Terms of Use | Afia Dental",
@@ -41,7 +41,7 @@ PAGES = [  # slug, title (<60 chars), description (~140-160), indexable
     ("our-dentists", "Our Team in West Roxbury, MA | Afia Dental",
      "Meet the Afia Dental team in West Roxbury: Dr. Alla Edriss, DDS, and pediatric dentist Dr. Eriselda Bano.", True),
     ("about", "About Us | Afia Dental, West Roxbury MA",
-     "Afia comes from the Arabic word for good health and well-being. Family dentistry in West Roxbury for over 40 years, formerly Parkway Dental.", True),
+     "Afia comes from the Arabic word for good health and well-being. Family dentistry in West Roxbury, formerly Parkway Dental.", True),
     ("404", "Page Not Found | Afia Dental",
      "This page doesn't exist. Visit the Afia Dental homepage, book online or call (617) 325-4100.", False),
 ]
