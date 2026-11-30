@@ -563,11 +563,12 @@ footer{--deep:#E6D8C1}
 .btn:hover{background:#E3BE7C}
 .foot-cta{--on-deep:#F1F5F3}
 .foot-last-band{background:#DCCBAF}
-.hero-bar > *{color:#1E3A35}
-.hero-bar > :nth-child(1){background:#FFFFFF}
-.hero-bar > :nth-child(2){background:#F6EEE0}
-.hero-bar > :nth-child(3){background:#E4D5BB}
-.hero-bar strong em{color:#7A5718}
+/* homepage strip: green steps (Nov 29, 2026) */
+.hero-bar > *{color:#fff}
+.hero-bar > :nth-child(1){background:#1E3A35}
+.hero-bar > :nth-child(2){background:#27483F}
+.hero-bar > :nth-child(3){background:#2E5650}
+.hero-bar strong em{color:#F0D9A8}
 .hero h1 .kicker{color:#6E4E14}
 
 
@@ -660,3 +661,9 @@ footer{--deep:#E6D8C1}
 .promo .promo-call:hover{background:#F3EBDD}
 .promo-fine{margin-top:16px;font-size:13px;line-height:1.45;color:#4F5F58}
 .np-terms{margin-top:14px;max-width:62ch;font-size:14px;line-height:1.45;opacity:.85}
+
+/* "Your first visit" steps: beige ramp, dark text (Nov 29, 2026) */
+.stage-p:nth-child(1){--sc:#D9C7A7;--si:#14302B}
+.stage-p:nth-child(2){--sc:#E4D5BB;--si:#14302B}
+.stage-p:nth-child(3){--sc:#EDE2CF;--si:#14302B}
+.stage-p:nth-child(4){--sc:#F6EEE0;--si:#14302B}
