@@ -290,8 +290,8 @@ def build():
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{page_url(s)}</loc><lastmod>{UPDATED_ISO}</lastmod></url>\n" for s, *_ in idx)
         + "</urlset>\n")
-    # Content signals (contentsignals.org): allow search and AI answers. ai-train left unset on purpose.
-    (OUT / "robots.txt").write_text(f"User-agent: *\nContent-Signal: search=yes, ai-input=yes\nAllow: /\n\nSitemap: {URL}/sitemap.xml\n")
+    # Content signals (contentsignals.org): allow search, AI answers and AI training (Lans, Nov 29).
+    (OUT / "robots.txt").write_text(f"User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\n\nSitemap: {URL}/sitemap.xml\n")
     a = S["address"]
     legal = {"privacy", "terms", "disclaimer", "accessibility", "notice-of-privacy-practices", "nondiscrimination"}
     link = lambda s, t, d: f"- [{t.split(' | ')[0]}]({page_url(s)}): {d}\n"
