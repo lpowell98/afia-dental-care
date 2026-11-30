@@ -605,8 +605,13 @@ footer{--deep:#E6D8C1}
 .bh-foot .today{text-decoration:none;opacity:1}
 .bh-contact + .c-note{margin-top:20px}
 /* Gold outline on every curved photo crop (Nov 29, 2026) */
-.smile-img,.frame,.doc-photo,.about-photo{border:2px solid var(--gold)}
-.index .inl,.thumb{border:1px solid var(--gold)}
+.smile-img,.about-photo{border:2px solid var(--gold)}
+.thumb{border:1px solid var(--gold)}
+/* dentist photos stay without an outline */
 /* Spacing tweaks (Nov 29, 2026) */
 .np-pay .plans-note{margin-top:24px!important}
 @media (min-width:901px){section[aria-labelledby="c-hours"]{padding-left:clamp(24px,3vw,48px)}}
+/* Thinner "Ready when you are" band (Nov 29, 2026) */
+.foot-cta{padding-block:clamp(22px,2.2vw,32px)}
+.foot-cta p{font-size:clamp(1.75rem,1.2rem + 2.2vw,3rem)}
+.foot-cta .btn{min-height:52px;font-size:var(--step-body)}
