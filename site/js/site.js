@@ -70,6 +70,18 @@
   document.addEventListener('keydown',function(e){if(e.key==='Escape'){var open=nds.filter(function(b){return b.getAttribute('aria-expanded')==='true'})[0];if(open){closeNd();open.focus()}}});
   document.addEventListener('focusin',function(e){if(!e.target.closest('.nd'))closeNd()});
 
+  /* $99 promo popup: once per visitor every 7 days, not on legal pages, after a short delay */
+  var promo=document.getElementById('promo');
+  if(promo&&typeof promo.showModal==='function'&&!/\/(privacy|terms|disclaimer|accessibility|notice-of-privacy-practices|nondiscrimination)\//.test(location.pathname)){
+    var KEY='afiaPromoSeen',seen=0;
+    try{seen=+localStorage.getItem(KEY)||0}catch(e){}
+    function closePromo(){if(promo.open)promo.close()}
+    promo.addEventListener('close',function(){try{localStorage.setItem(KEY,String(Date.now()))}catch(e){}});
+    promo.querySelector('.promo-x').addEventListener('click',closePromo);
+    promo.addEventListener('click',function(e){var r=promo.getBoundingClientRect(),out=e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom;if((e.target===promo&&out)||e.target.closest('a'))closePromo()});
+    if(Date.now()-seen>7*864e5){setTimeout(function(){if(!document.querySelector('dialog[open]'))promo.showModal()},4000)}
+  }
+
   /* contact map: Google Maps loads only when the visitor taps "Show map" (no Google cookies before that) */
   var mapBtn=document.querySelector('[data-map]');
   if(mapBtn){mapBtn.addEventListener('click',function(){

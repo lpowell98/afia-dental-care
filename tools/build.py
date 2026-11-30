@@ -33,7 +33,7 @@ PAGES = [  # slug, title (<60 chars), description (~140-160), indexable
     ("contact", "Contact & Directions | Afia Dental, West Roxbury MA",
      "Call (617) 325-4100, book online or visit Afia Dental at 1208B VFW Parkway, Suite 307 in the Ingleside Mall, West Roxbury. Hours, parking and directions.", True),
     ("new-patients", "New Patients | Afia Dental, West Roxbury MA",
-     "New to Afia Dental? Your $139 first visit includes an exam, cleaning and 4 digital X-rays. What to bring, insurance and payment options in West Roxbury.", True),
+     "New to Afia Dental? Your $99 first visit includes an exam, cleaning and 4 digital X-rays. What to bring, insurance and payment options in West Roxbury.", True),
     ("notice-of-privacy-practices", "Notice of Privacy Practices | Afia Dental",
      "How Afia Dental may use and share your dental and health information, your rights under HIPAA, and how to contact our Privacy Officer or file a complaint.", True),
     ("nondiscrimination", "Nondiscrimination & Language Help | Afia Dental",
@@ -157,6 +157,8 @@ HEAD = """<!doctype html>
 <body>
 """
 
+PROMO_TERMS = "For new patients. Cleaning is included in the absence of gum disease; if other treatment is needed, your cleaning may be scheduled for a later visit. One use per patient. Cannot be combined with other offers. Additional treatment and fees may apply. No cash value."
+
 HEADER = """<a class="skip" href="#main">Skip to content</a>
 <header class="bar" id="top">
   {{TOPBAR}}
@@ -222,7 +224,7 @@ def service_body(sv):
 </article>
 <div class="svc-side"><div class="side-card">
 <p class="side-h">Book a visit</p>
-<p>New patients: <strong>$139</strong> exam, cleaning and 4 digital X-rays. Emergency exam <strong>$59</strong>.</p>
+<p>New patients: <strong>$99</strong> exam, cleaning and 4 digital X-rays. Emergency exam <strong>$59</strong>.</p>
 <a class="btn" href="/#book" data-book>Request an appointment</a>
 <a class="side-tel" href="tel:+16173254100">(617) 325-4100</a>
 <p class="side-small">Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed<br>1208B VFW Parkway, Suite 307, West Roxbury<br><a href="/contact/#map">Map and directions</a></p>
@@ -240,6 +242,8 @@ def build():
     ver = hashlib.md5((OUT / "css/site.css").read_bytes() + (OUT / "js/site.js").read_bytes()).hexdigest()[:8]
     footer = (SRC / "partials/footer.html").read_text()
     topbar = (SRC / "partials/topbar.html").read_text().strip()
+    promo_bar = (SRC / "partials/promo-bar.html").read_text().strip()
+    promo_pop = (SRC / "partials/promo-pop.html").read_text().strip().replace("{{PROMO_TERMS}}", PROMO_TERMS)
     email_sentence = f", email <a href=\"mailto:{S['email']}\">{S['email']}</a>," if S.get("email") else ","
     allp = [(s_, t, d, i, None) for s_, t, d, i in PAGES] + [(x["slug"], x["title"], x["desc"], True, service_body(x)) for x in SERVICES]
     for slug, title, desc, index, sbody in allp:
@@ -264,6 +268,10 @@ def build():
                 body = (HEADER + f'<main id="main">\n<section class="pg-band"><div class="wrap">{top}</div></section>\n'
                         f'<div class="wrap {"page" if wide else "doc"}">\n{inner[m.end():]}</div></main>\n' + "\n{{FOOTER}}\n")
         body = body.replace("{{FOOTER}}", footer).replace("{{TOPBAR}}", topbar)
+        # $99 new-patient promo: banner above the header on every page, popup before </body> (Nov 29, 2026)
+        if slug != "404":
+            body = body.replace('<a class="skip" href="#main">Skip to content</a>', '<a class="skip" href="#main">Skip to content</a>\n' + promo_bar, 1)
+            body = body.rstrip() + "\n" + promo_pop
         body = body.replace("{{NPP_EFFECTIVE}}", S.get("nppEffective") or "to be set when Afia Dental adopts this notice").replace("{{UPDATED}}", UPDATED).replace("{{EMAIL_SENTENCE}}", email_sentence).replace("{{EMAIL}}", S.get("email", ""))
         head = HEAD.format(title=html.escape(title), desc=html.escape(desc), canon=page_url(slug),
                            robots='<meta name="robots" content="noindex">\n' if not index else "",
@@ -288,7 +296,7 @@ def build():
         f"# {S['name']}\n\n> {S['description']}\n\n"
         f"- Address: {a['streetAddress']}, {a['addressLocality']}, {a['addressRegion']} {a['postalCode']} (Ingleside Mall)\n"
         f"- Phone: {S['phoneDisplay']}\n- Hours: Tue, Thu, Fri 8 am-5 pm; Sat 8 am-3 pm; closed Sun, Mon, Wed\n"
-        f"- New-patient visit $139 (exam, cleaning, 4 digital X-rays); emergency exam $59\n"
+        f"- New-patient visit $99 (exam, cleaning, 4 digital X-rays); emergency exam $59\n"
         f"- Dentists: " + "; ".join(f"{d['name']} ({d['focus'].lower()})" for d in S["dentists"]) + "\n"
         f"- Book online: {URL}/#book\n\n## Pages\n\n"
         + "".join(f"- [{t.split(' | ')[0]}]({page_url(s)}): {d}\n" for s, t, d, _ in idx))

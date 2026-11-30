@@ -18,7 +18,7 @@
 - Dr. Eriselda Bano — pediatric
 
 ## Verifiable facts to state exactly (client confirmed Nov 2026)
-- New-patient visit $139 (exam, cleaning, four digital X-rays); emergency exam $59
+- New-patient special $99 (exam, cleaning, four digital X-rays, oral cancer screening; terms in tools/build.py PROMO_TERMS); emergency exam $59
 - Google: 4.7 stars, 99 reviews (Parkway Dental listing, to be renamed)
 
 ## Profiles (name and phone must match the site)

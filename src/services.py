@@ -175,9 +175,9 @@ SERVICES = [
  "slug": "dental-check-ups",
  "name": "Check-ups & cleanings",
  "title": "Dental Check-ups in West Roxbury, MA | Afia Dental",
- "desc": "Dental check-ups and cleanings in West Roxbury, MA: exam, professional cleaning, oral cancer screening and digital X-rays. New patients $139. Book online.",
+ "desc": "Dental check-ups and cleanings in West Roxbury, MA: exam, professional cleaning, oral cancer screening and digital X-rays. New patients $99. Book online.",
  "img": "cleanings", "alt": "Smiling patient with her hygienist and dentist during a check-up",
- "lead": "Regular check-ups are the foundation of a healthy smile. Whether it’s your first visit or your first in a while, a routine exam catches small problems before they grow, and a professional cleaning keeps your teeth and gums healthy between visits. New patients start with a <strong>$139 visit</strong>: exam, cleaning and 4 digital X-rays.",
+ "lead": "Regular check-ups are the foundation of a healthy smile. Whether it’s your first visit or your first in a while, a routine exam catches small problems before they grow, and a professional cleaning keeps your teeth and gums healthy between visits. New patients start with a <strong>$99 visit</strong>: exam, cleaning and 4 digital X-rays.",
  "sections": [
   ("The exam", """
 <p>We start by talking about your dental history, medications, health conditions, allergies and any worries you have. Being open with us helps us care for you well. Then we examine your teeth, gums and bite for decay, sores, gum recession and gum pockets, which can be an early sign of gum disease. Every check-up includes an oral cancer screening.</p>"""),
@@ -195,7 +195,7 @@ SERVICES = [
  ],
  "faqs": [
   ("How often should I come in?", "Every six months for most people. Waiting longer gives plaque time to harden into tartar, which can lead to cavities and gum disease."),
-  ("What does the $139 new-patient visit include?", "A full exam, a professional cleaning and 4 digital X-rays."),
+  ("What does the $99 new-patient visit include?", "A full exam, a professional cleaning and 4 digital X-rays."),
   ("What’s the difference between a check-up and a dental exam?", "They overlap. A full exam, usually at your first visit, also checks your head and neck and gives us a complete picture of your mouth."),
   ("Why do I need X-rays?", "They show decay, infection and bone problems below the gumline and between teeth that we can’t see in the mirror."),
   ("What if it’s been years since my last visit?", "That’s common and nothing to be embarrassed about. We’ll start where you are and make a plan together."),
