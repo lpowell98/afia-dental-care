@@ -21,7 +21,7 @@ URL = S["url"]
 
 PAGES = [  # slug, title (<60 chars), description (~140-160), indexable
     ("", "Dentist in West Roxbury, MA | Afia Dental",
-     "Family and cosmetic dentistry in West Roxbury, MA, open Saturdays. Crowns, Invisalign, kids' care and same-day emergencies. Book online.", True),
+     "Family and cosmetic dentistry in West Roxbury, MA, open Tuesday to Friday and every other Saturday. Crowns, Invisalign, kids' care and same-day emergencies. Book online.", True),
     ("privacy", "Privacy Policy | Afia Dental",
      "How the Afia Dental website handles visit statistics, online booking through Simplifeye and the information you share with our West Roxbury office.", True),
     ("terms", "Terms of Use | Afia Dental",
@@ -39,7 +39,7 @@ PAGES = [  # slug, title (<60 chars), description (~140-160), indexable
     ("nondiscrimination", "Nondiscrimination & Language Help | Afia Dental",
      "Afia Dental does not discriminate and offers free interpreters, language help and accessible formats. How to ask for help or file a grievance or complaint.", True),
     ("our-dentists", "Our Team in West Roxbury, MA | Afia Dental",
-     "Meet the Afia Dental team in West Roxbury: Dr. Alla Edriss, DDS, and pediatric dentist Dr. Eriselda Bano.", True),
+     "Meet the Afia Dental team in West Roxbury: Dr. Alla Edriss, DDS, Dr. Natalie Sokoloff, DMD, and pediatric dentist Dr. Eriselda Bano.", True),
     ("about", "About Us | Afia Dental, West Roxbury MA",
      "Afia comes from the Arabic word for good health and well-being. Family dentistry in West Roxbury, formerly Parkway Dental.", True),
     ("404", "Page Not Found | Afia Dental",
@@ -227,7 +227,7 @@ def service_body(sv):
 <p>New patients: <strong>$99</strong> exam, cleaning and 4 digital X-rays. Emergency exam <strong>$59</strong>.</p>
 <a class="btn" href="/#book" data-book>Request an appointment</a>
 <a class="side-tel" href="tel:+16173254100">(617) 325-4100</a>
-<p class="side-small">Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed<br>1208B VFW Parkway, Suite 307, West Roxbury<br><a href="/contact/#map">Map and directions</a></p>
+<p class="side-small">Tue–Fri 8–5 · every other Sat 8–3 · Sun, Mon closed<br>1208B VFW Parkway, Suite 307, West Roxbury<br><a href="/contact/#map">Map and directions</a></p>
 </div></div>
 </div>
 <section class="wrap svc-related" aria-labelledby="rel-h"><h2 id="rel-h">Related services</h2><div class="tiles rel">{rel}</div></section>
@@ -298,7 +298,7 @@ def build():
     head_txt = (f"# {S['name']}\n\n> {S['description']}\n\n"
         f"- Address: {a['streetAddress']}, {a['addressLocality']}, {a['addressRegion']} {a['postalCode']} (Ingleside Mall)\n"
         f"- Areas served: {', '.join(x.split(',')[0] for x in S['areaServed'])}\n"
-        f"- Phone: {S['phoneDisplay']}\n- Hours: Tue, Thu, Fri 8 am-5 pm; Sat 8 am-3 pm; closed Sun, Mon, Wed\n"
+        f"- Phone: {S['phoneDisplay']}\n- Hours: Tue-Fri 8 am-5 pm; every other Sat 8 am-3 pm (call to confirm); closed Sun, Mon\n"
         f"- New-patient visit $99 (exam, cleaning, 4 digital X-rays); emergency exam $59\n"
         f"- Dentists: " + "; ".join(f"{d['name']} ({d['focus'].lower()})" for d in S["dentists"]) + "\n"
         f"- Book online: {URL}/#book\n")

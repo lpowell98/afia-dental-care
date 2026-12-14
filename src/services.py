@@ -185,13 +185,6 @@ SERVICES = [
 <p>Your hygienist removes plaque and tartar above and below the gumline, flosses between your teeth and polishes them smooth so plaque has a harder time sticking. Flossing may feel tender if you don’t floss often; that eases as you make it a habit.</p>"""),
   ("Digital X-rays", """
 <p>New patients and anyone who hasn’t had X-rays in a while may need them. X-rays show what we can’t see, like decay between teeth, around the roots and below the gumline. Digital X-rays are quick and use a low dose of radiation.</p>"""),
-  ("Care between visits", """
-<ul>
-<li>Brush at least twice a day with fluoride toothpaste</li>
-<li>Floss once a day</li>
-<li>Use a fluoride mouthwash</li>
-<li>Limit sugary foods and drinks, and avoid smoking</li>
-</ul>"""),
  ],
  "faqs": [
   ("How often should I come in?", "Every six months for most people. Waiting longer gives plaque time to harden into tartar, which can lead to cavities and gum disease."),
@@ -298,7 +291,7 @@ SERVICES = [
   ("Do you offer same-day emergency care?", "Yes. We set aside time every day for emergencies. Call (617) 325-4100 and we’ll do our best to see you today."),
   ("How much is an emergency visit?", "The emergency exam is $59. Treatment costs depend on the problem, and you’ll get a clear estimate before we begin."),
   ("What should I do if a tooth gets knocked out?", "Hold it by the crown, not the root, rinse it gently and keep it in milk or saliva. Call (617) 325-4100 and come in right away. Don’t put a child’s baby tooth back in; call us for instructions."),
-  ("What if it happens when you’re closed?", "We’re open Tuesday, Thursday and Friday 8–5, and Saturday 8–3. Outside those hours, call us when we open. If you have trouble breathing or swallowing, or swelling spreading toward your eye or neck, call 911 or go to the nearest emergency room."),
+  ("What if it happens when you’re closed?", "We’re open Tuesday to Friday 8–5, and every other Saturday 8–3 (call to confirm). Outside those hours, call us when we open. If you have trouble breathing or swallowing, or swelling spreading toward your eye or neck, call 911 or go to the nearest emergency room."),
  ],
  "related": ["tooth-extraction", "dental-crowns-and-bridges", "pediatric-dentistry"],
 },

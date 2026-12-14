@@ -10,12 +10,13 @@
 - Phone (one number, same everywhere): (617) 325-4100
 - Email: info@afiadentalcare.com
 - Address: 1208B VFW Parkway, Suite 307 (Ingleside Mall), West Roxbury, MA 02132
-- Hours (Nov 29, 2026): Tue, Thu, Fri 8 am–5 pm; Sat 8 am–3 pm; closed Sun, Mon, Wed
+- Hours (Dec 13, 2026): Tue–Fri 8 am–5 pm; every other Sat 8 am–3 pm (call to confirm); closed Sun, Mon. Schema lists Tue–Fri only, since it can't express alternate Saturdays.
 - Booking: Simplifeye self-scheduler (widget key IrHKYGy15IWvHMTRuLTQFkmMl23qGrJ). No booking forms on the site (HIPAA).
 
 ## Dentists (as shown on the site)
 - Dr. Alla Edriss, DDS — dentist (do not call her the owner on the site, Nov 29 2026); general and family [school and credentials to confirm; photo is an AE monogram placeholder]
 - Dr. Eriselda Bano — pediatric
+- Dr. Natalie Sokoloff, DMD — dentist, general (added Dec 13, 2026; NS monogram until headshot)
 - Placeholder card "New dentist joining soon" (img/dr-new.webp) on Our team and the homepage; replace when the new dentist is confirmed (not in site.json/schema)
 
 ## Verifiable facts to state exactly (client confirmed Nov 2026)

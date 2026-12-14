@@ -9,7 +9,7 @@
   setTimeout(function(){els.forEach(show)},2500);
 
   /* open-now status from real hours, Boston time */
-  var H={0:null,1:null,2:[8,17],3:null,4:[8,17],5:[8,17],6:[8,15]};
+  var H={0:null,1:null,2:[8,17],3:[8,17],4:[8,17],5:[8,17],6:[8,15]};
   var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
   function fmt(h){return (h>12?h-12:h)+(h>=12?' pm':' am')}
   function tick(){
@@ -22,8 +22,10 @@
       document.querySelectorAll('[data-day]').forEach(function(e){var on=e.getAttribute('data-day').split(' ').indexOf(String(d))>-1;e.classList.toggle('today',on);if(on)e.setAttribute('aria-current','date');else e.removeAttribute('aria-current')});
       var now=document.getElementById('now'),next=document.getElementById('next'),dot=document.getElementById('dot');
       var today=H[d],st=document.getElementById('open-status');
-      if(st){st.textContent=(today&&t>=today[0]&&t<today[1])?'Open now, until '+fmt(today[1])+' today':'Closed now'}
+      var alt=d===6&&today&&t>=today[0]&&t<today[1];
+      if(st){st.textContent=alt?'Open every other Saturday until 3 pm. Call to confirm.':(today&&t>=today[0]&&t<today[1])?'Open now, until '+fmt(today[1])+' today':'Closed now'}
       if(!now)return;
+      if(alt){dot.classList.remove('open');now.textContent='Open every other Saturday';next.textContent='Until 3 pm on open Saturdays. Call to confirm.';return}
       if(today&&t>=today[0]&&t<today[1]){
         var left=today[1]-t;
         now.textContent='Open now';dot.classList.add('open');
@@ -34,7 +36,7 @@
         if(today&&t<today[0]){start=today[0]}
         else{do{dd=(dd+1)%7;k++}while(!H[dd]);start=H[dd][0]}
         now.textContent='Closed now';
-        next.textContent='Opens '+(k===0?'today':k===1?'tomorrow':names[dd])+' at '+fmt(start)+'.';
+        next.textContent=dd===6?'Opens '+(k===0?'today':k===1?'tomorrow':names[dd])+' at '+fmt(start)+' on open Saturdays (every other week). Call to confirm.':'Opens '+(k===0?'today':k===1?'tomorrow':names[dd])+' at '+fmt(start)+'.';
       }
     }catch(e){}
   }
@@ -43,7 +45,7 @@
   /* dentist index with preview */
   var bios=['Dr. Edriss provides family care from check-ups and cleanings to fillings and crowns.',
     'Dr. Bano brings warmth and patience to every child\'s visit, so first trips to the dentist build trust instead of fear.',
-    'We’re welcoming another dentist to Afia Dental. Check back soon to meet them.'];
+    'Dr. Sokoloff provides general care from check-ups and cleanings to fillings.'];
   var btns=[].slice.call(document.querySelectorAll('#index button')),imgs=[].slice.call(document.querySelectorAll('.frame img')),bio=document.getElementById('bio');
   function pick(i){btns.forEach(function(b,j){b.classList.toggle('on',j===i)});imgs.forEach(function(m,j){m.classList.toggle('on',j===i)});bio.textContent=bios[i]}
   btns.forEach(function(b,i){b.addEventListener('mouseenter',function(){pick(i)});b.addEventListener('focus',function(){pick(i)});b.addEventListener('click',function(){pick(i)})});

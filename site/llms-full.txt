@@ -5,9 +5,9 @@
 - Address: 1208B VFW Parkway, Suite 307, West Roxbury, MA 02132 (Ingleside Mall)
 - Areas served: West Roxbury, Roslindale, Dedham, Needham, Hyde Park, Boston
 - Phone: (617) 325-4100
-- Hours: Tue, Thu, Fri 8 am-5 pm; Sat 8 am-3 pm; closed Sun, Mon, Wed
+- Hours: Tue-Fri 8 am-5 pm; every other Sat 8 am-3 pm (call to confirm); closed Sun, Mon
 - New-patient visit $99 (exam, cleaning, 4 digital X-rays); emergency exam $59
-- Dentists: Dr. Alla Edriss, DDS (general and family dentistry); Dr. Eriselda Bano (pediatric dentistry)
+- Dentists: Dr. Alla Edriss, DDS (general and family dentistry); Dr. Eriselda Bano (pediatric dentistry); Dr. Natalie Sokoloff, DMD (general dentistry)
 - Book online: https://afiadentalcare.com/#book
 
 
@@ -23,11 +23,11 @@ Family and cosmetic dentistry in West Roxbury. Toddlers to grandparents, one off
 
 Request an appointment Call (617) 325-4100
 
-Open Tue, Thu, Fri and Sat
+Open Tue–Fri and every other Sat
 
 1208B VFW Parkway, Suite 307 · Ingleside Mall
 
-Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed
+Tue–Fri 8–5 · Every other Sat 8–3 · Sun, Mon closed
 
 $99 new-patient visit Exam, cleaning and 4 digital X-rays ·
 
@@ -71,7 +71,7 @@ Plenty of our patients arrive nervous. We listen first, tell you what each step 
 
 ### Easy to reach
 
-We’re in Suite 307 of the Ingleside Mall on VFW Parkway, near West Roxbury Crossings, with parking on site and bus stops nearby. We open at 8 am, and on Saturdays too. Map and directions
+We’re in Suite 307 of the Ingleside Mall on VFW Parkway, near West Roxbury Crossings, with parking on site and bus stops nearby. We open at 8 am, and every other Saturday too. Map and directions
 
 Request an appointment
 
@@ -284,7 +284,7 @@ Home / Contact
 
 Find us in Suite 307 of the Ingleside Mall in West Roxbury, with parking right outside.
 
-Tue, Thu, Fri 8–5 · Sat 8–3
+Tue–Fri 8–5 · every other Sat 8–3
 
 ## Call
 
@@ -332,7 +332,7 @@ Tue
 
 Wed
 
-Closed
+8:00 AM – 5:00 PM
 
 Thu
 
@@ -344,7 +344,7 @@ Fri
 
 Sat
 
-8:00 AM – 3:00 PM
+8:00 AM – 3:00 PM, every other week
 
 Sun
 
@@ -704,6 +704,10 @@ Dr. Edriss is a dentist at Afia Dental. She provides family care, from check-ups
 
 - Doctor of Dental Surgery (DDS)
 
+- Bachelor of Dental Surgery, University of Medical Sciences and Technology
+
+- Member, Massachusetts Dental Society
+
 ## Dr. Eriselda Bano
 
 Pediatric dentist
@@ -718,11 +722,13 @@ Dr. Bano brings warmth and patience to every child’s visit, so first trips to 
 
 - Dental degree, University of Tirana Faculty of Dental Medicine
 
-## New dentist joining soon
+## Dr. Natalie Sokoloff, DMD
 
-Dentist
+Dentist · General dentistry
 
-We’re welcoming another dentist to Afia Dental. Check back soon to meet them.
+Dr. Sokoloff is a dentist at Afia Dental, providing general care from check-ups and cleanings to fillings.
+
+- Doctor of Dental Medicine (DMD)
 
 
 ---
@@ -749,7 +755,7 @@ Afia comes from the Arabic word ʿāfiya, meaning good health and well-being. It
 
 Many West Roxbury families knew us as Parkway Dental. Today we’re Afia Dental, in the same place: Suite 307 of the Ingleside Mall at 1208B VFW Parkway.
 
-Our dentists include Dr. Alla Edriss, DDS, and pediatric dentist Dr. Eriselda Bano, who cares for our youngest patients.
+Our dentists include Dr. Alla Edriss, DDS, Dr. Natalie Sokoloff, DMD, and pediatric dentist Dr. Eriselda Bano, who cares for our youngest patients.
 
 Meet our team
 
@@ -761,7 +767,7 @@ Meet our team
 
 - One office for the whole family. Toddlers to grandparents, with gentle visits for kids.
 
-- Open Saturdays. Tue, Thu and Fri 8–5, Saturday 8–3. Walk-ins welcome.
+- Open every other Saturday. Tuesday to Friday 8–5, every other Saturday 8–3. Walk-ins welcome.
 
 
 ---
@@ -836,7 +842,7 @@ Request an appointment
 
 (617) 325-4100
 
-Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed
+Tue–Fri 8–5 · every other Sat 8–3 · Sun, Mon closed
 
 1208B VFW Parkway, Suite 307, West Roxbury
 
@@ -933,7 +939,7 @@ Request an appointment
 
 (617) 325-4100
 
-Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed
+Tue–Fri 8–5 · every other Sat 8–3 · Sun, Mon closed
 
 1208B VFW Parkway, Suite 307, West Roxbury
 
@@ -1026,7 +1032,7 @@ Request an appointment
 
 (617) 325-4100
 
-Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed
+Tue–Fri 8–5 · every other Sat 8–3 · Sun, Mon closed
 
 1208B VFW Parkway, Suite 307, West Roxbury
 
@@ -1113,7 +1119,7 @@ Request an appointment
 
 (617) 325-4100
 
-Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed
+Tue–Fri 8–5 · every other Sat 8–3 · Sun, Mon closed
 
 1208B VFW Parkway, Suite 307, West Roxbury
 
@@ -1198,7 +1204,7 @@ Request an appointment
 
 (617) 325-4100
 
-Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed
+Tue–Fri 8–5 · every other Sat 8–3 · Sun, Mon closed
 
 1208B VFW Parkway, Suite 307, West Roxbury
 
@@ -1245,16 +1251,6 @@ Your hygienist removes plaque and tartar above and below the gumline, flosses be
 
 New patients and anyone who hasn’t had X-rays in a while may need them. X-rays show what we can’t see, like decay between teeth, around the roots and below the gumline. Digital X-rays are quick and use a low dose of radiation.
 
-## Care between visits
-
-- Brush at least twice a day with fluoride toothpaste
-
-- Floss once a day
-
-- Use a fluoride mouthwash
-
-- Limit sugary foods and drinks, and avoid smoking
-
 ## Frequently asked questions
 
 How often should I come in?
@@ -1285,7 +1281,7 @@ Request an appointment
 
 (617) 325-4100
 
-Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed
+Tue–Fri 8–5 · every other Sat 8–3 · Sun, Mon closed
 
 1208B VFW Parkway, Suite 307, West Roxbury
 
@@ -1372,7 +1368,7 @@ Request an appointment
 
 (617) 325-4100
 
-Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed
+Tue–Fri 8–5 · every other Sat 8–3 · Sun, Mon closed
 
 1208B VFW Parkway, Suite 307, West Roxbury
 
@@ -1473,7 +1469,7 @@ Request an appointment
 
 (617) 325-4100
 
-Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed
+Tue–Fri 8–5 · every other Sat 8–3 · Sun, Mon closed
 
 1208B VFW Parkway, Suite 307, West Roxbury
 
@@ -1548,7 +1544,7 @@ Hold it by the crown, not the root, rinse it gently and keep it in milk or saliv
 
 What if it happens when you’re closed?
 
-We’re open Tuesday, Thursday and Friday 8–5, and Saturday 8–3. Outside those hours, call us when we open. If you have trouble breathing or swallowing, or swelling spreading toward your eye or neck, call 911 or go to the nearest emergency room.
+We’re open Tuesday to Friday 8–5, and every other Saturday 8–3 (call to confirm). Outside those hours, call us when we open. If you have trouble breathing or swallowing, or swelling spreading toward your eye or neck, call 911 or go to the nearest emergency room.
 
 Book a visit
 
@@ -1558,7 +1554,7 @@ Request an appointment
 
 (617) 325-4100
 
-Tue, Thu, Fri 8–5 · Sat 8–3 · Sun, Mon, Wed closed
+Tue–Fri 8–5 · every other Sat 8–3 · Sun, Mon closed
 
 1208B VFW Parkway, Suite 307, West Roxbury
 
