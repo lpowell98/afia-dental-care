@@ -39,7 +39,7 @@ PAGES = [  # slug, title (<60 chars), description (~140-160), indexable
     ("nondiscrimination", "Nondiscrimination & Language Help | Afia Dental",
      "Afia Dental does not discriminate and offers free interpreters, language help and accessible formats. How to ask for help or file a grievance or complaint.", True),
     ("our-dentists", "Our Team in West Roxbury, MA | Afia Dental",
-     "Meet the Afia Dental team in West Roxbury: Dr. Alla Edriss, DDS, Dr. Natalie Sokoloff, DMD, and pediatric dentist Dr. Eriselda Bano.", True),
+     "Meet the Afia Dental team in West Roxbury: Dr. E, DDS, Dr. Natalie Sokoloff, DMD, and pediatric dentist Dr. Eriselda Bano.", True),
     ("about", "About Us | Afia Dental, West Roxbury MA",
      "Afia comes from the Arabic word for good health and well-being. Family dentistry in West Roxbury, formerly Parkway Dental.", True),
     ("404", "Page Not Found | Afia Dental",

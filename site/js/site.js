@@ -43,7 +43,7 @@
   tick();setInterval(tick,60000);
 
   /* dentist index with preview */
-  var bios=['Dr. Edriss provides family care from check-ups and cleanings to fillings and crowns.',
+  var bios=['Dr. E provides family care from check-ups and cleanings to fillings and crowns.',
     'Dr. Bano brings warmth and patience to every child\'s visit, so first trips to the dentist build trust instead of fear.',
     'Dr. Sokoloff provides general care from check-ups and cleanings to fillings.'];
   var btns=[].slice.call(document.querySelectorAll('#index button')),imgs=[].slice.call(document.querySelectorAll('.frame img')),bio=document.getElementById('bio');
