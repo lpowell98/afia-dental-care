@@ -21,7 +21,7 @@ URL = S["url"]
 
 PAGES = [  # slug, title (<60 chars), description (~140-160), indexable
     ("", "Dentist in West Roxbury, MA | Afia Dental",
-     "Family and cosmetic dentistry in West Roxbury, MA, open Tuesday to Friday and every other Saturday. Crowns, Invisalign, kids' care and same-day emergencies. Book online.", True),
+     "Family and cosmetic dentistry in West Roxbury, MA, open Monday to Thursday and every other Saturday. Crowns, fillings, kids' care and same-day emergencies. Book online.", True),
     ("privacy", "Privacy Policy | Afia Dental",
      "How the Afia Dental website handles visit statistics, online booking through Simplifeye and the information you share with our West Roxbury office.", True),
     ("terms", "Terms of Use | Afia Dental",
@@ -31,9 +31,9 @@ PAGES = [  # slug, title (<60 chars), description (~140-160), indexable
     ("accessibility", "Accessibility | Afia Dental",
      "Afia Dental aims to meet WCAG 2.1 AA on afiadentalcare.com. Call (617) 325-4100 for help booking or to report an accessibility problem.", True),
     ("contact", "Contact & Directions | Afia Dental, West Roxbury MA",
-     "Call (617) 325-4100, book online or visit Afia Dental at 1208B VFW Parkway, Suite 307 in the Ingleside Mall, West Roxbury. Hours, parking and directions.", True),
+     "Call (617) 325-4100, book online or visit Afia Dental at 1208B VFW Parkway, Suite 307, West Roxbury, with parking right outside. Hours and directions.", True),
     ("new-patients", "New Patients | Afia Dental, West Roxbury MA",
-     "New to Afia Dental? Your $99 first visit includes an exam, cleaning and 4 digital X-rays. What to bring, insurance and payment options in West Roxbury.", True),
+     "New to Afia Dental without insurance? Your $99 first visit includes an exam, cleaning and 4 digital X-rays. What to bring, insurance and payment options in West Roxbury.", True),
     ("notice-of-privacy-practices", "Notice of Privacy Practices | Afia Dental",
      "How Afia Dental may use and share your dental and health information, your rights under HIPAA, and how to contact our Privacy Officer or file a complaint.", True),
     ("nondiscrimination", "Nondiscrimination & Language Help | Afia Dental",
@@ -157,7 +157,7 @@ HEAD = """<!doctype html>
 <body>
 """
 
-PROMO_TERMS = "For new patients. Cleaning is included in the absence of gum disease; if other treatment is needed, your cleaning may be scheduled for a later visit. One use per patient. Cannot be combined with other offers. Additional treatment and fees may apply. No cash value."
+PROMO_TERMS = "For new patients without dental insurance. Cleaning is included in the absence of gum disease; if other treatment is needed, your cleaning may be scheduled for a later visit. One use per patient. Cannot be combined with other offers. Additional treatment and fees may apply. No cash value."
 
 HEADER = """<a class="skip" href="#main">Skip to content</a>
 <header class="bar" id="top">
@@ -174,12 +174,15 @@ SHORT = {
     "preventative-dentistry": "Fluoride, sealants and habits that stop problems early.",
     "dental-crowns-and-bridges": "Crowns, bridges and fillings that look natural.",
     "restorative-dentistry": "Fillings, crowns, bridges and dentures.",
-    "invisalign": "Clear aligners that straighten teeth without metal braces.",
+    "invisalign": "Coming soon: clear aligners that straighten teeth without metal braces.",
     "cosmetic-dentistry": "Whitening, veneers, bonding and smile makeovers.",
     "pediatric-dentistry": "Gentle visits for toddlers to teens, led by Dr. Bano.",
     "tooth-extraction": "Simple and surgical extractions, including wisdom teeth.",
     "dental-emergencies": "Same-day care for pain, chips and broken teeth.",
 }
+
+
+SOON = ' <span class="soon">Coming soon</span>'
 
 
 def tile(slug):
@@ -188,12 +191,18 @@ def tile(slug):
     iw, ih = Image.open(OUT / f"img/{sv['img']}.webp").size
     return (f'<a class="tile" href="/{slug}/"><div class="stage"><div class="smile-img">'
             f'<img src="/img/{sv["img"]}.webp" alt="" width="{iw}" height="{ih}" loading="lazy"></div></div>'
-            f'<h3>{notr(sv["name"])}</h3><p>{SHORT[slug]}</p></a>')
+            f'<h3>{notr(sv["name"])}{SOON if sv.get("soon") else ""}</h3><p>{SHORT[slug]}</p></a>')
 
 
 def notr(t):
     """Keep brand names out of browser auto-translation in visible copy."""
     return re.sub(r"(Invisalign®?(?: Teen)?|All-on-4®|Afia Dental)", r'<span translate="no">\1</span>', t)
+
+
+HERO_BOOK = '<div class="hero-actions"><a class="btn" href="/#book" data-book>Request an appointment</a><a class="btn ghost" href="tel:+16173254100">Call (617) 325-4100</a></div>'
+HERO_SOON = '<div class="hero-actions"><a class="btn" href="tel:+16173254100">Call to ask about Invisalign</a></div>'
+SIDE_BOOK = '<a class="btn" href="/#book" data-book>Request an appointment</a>'
+SIDE_SOON = '<a class="btn" href="tel:+16173254100">Call to ask about Invisalign</a>'
 
 
 def service_body(sv):
@@ -210,9 +219,9 @@ def service_body(sv):
 <section class="svc-hero"><div class="wrap svc-hero-in">
 <div class="svc-hero-text">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/#services">Services</a><span aria-hidden="true">/</span><span aria-current="page">{sv["name"]}</span></nav>
-<h1>{notr(h1)}</h1>
+<h1>{notr(h1)}{SOON if sv.get("soon") else ""}</h1>
 <p class="svc-lead">{notr(sv["lead"])}</p>
-<div class="hero-actions"><a class="btn" href="/#book" data-book>Request an appointment</a><a class="btn ghost" href="tel:+16173254100">Call (617) 325-4100</a></div>
+{HERO_SOON if sv.get("soon") else HERO_BOOK}
 </div>
 <div class="svc-hero-img smile-img"><img src="/img/{sv["img"]}.webp" alt="{sv["alt"]}" width="{w}" height="{h}" fetchpriority="high"></div>
 </div></section>
@@ -223,11 +232,11 @@ def service_body(sv):
 {qs}</div>
 </article>
 <div class="svc-side"><div class="side-card">
-<p class="side-h">Book a visit</p>
-<p>New patients: <strong>$99</strong> exam, cleaning and 4 digital X-rays. Emergency exam <strong>$59</strong>.</p>
-<a class="btn" href="/#book" data-book>Request an appointment</a>
+<p class="side-h">{"Ask about Invisalign" if sv.get("soon") else "Book a visit"}</p>
+<p>New patients without dental insurance: <strong>$99</strong> exam, cleaning and 4 digital X-rays. Emergency exam <strong>$59</strong>.</p>
+{SIDE_SOON if sv.get("soon") else SIDE_BOOK}
 <a class="side-tel" href="tel:+16173254100">(617) 325-4100</a>
-<p class="side-small">Tue–Fri 8–5 · every other Sat 8–3 · Sun, Mon closed<br>1208B VFW Parkway, Suite 307, West Roxbury<br><a href="/contact/#map">Map and directions</a></p>
+<p class="side-small">Mon–Thu 9–5 · every other Sat 9–3 · Fri, Sun closed<br>1208B VFW Parkway, Suite 307, West Roxbury<br><a href="/contact/#map">Map and directions</a></p>
 </div></div>
 </div>
 <section class="wrap svc-related" aria-labelledby="rel-h"><h2 id="rel-h">Related services</h2><div class="tiles rel">{rel}</div></section>
@@ -296,10 +305,10 @@ def build():
     legal = {"privacy", "terms", "disclaimer", "accessibility", "notice-of-privacy-practices", "nondiscrimination"}
     link = lambda s, t, d: f"- [{t.split(' | ')[0]}]({page_url(s)}): {d}\n"
     head_txt = (f"# {S['name']}\n\n> {S['description']}\n\n"
-        f"- Address: {a['streetAddress']}, {a['addressLocality']}, {a['addressRegion']} {a['postalCode']} (Ingleside Mall)\n"
+        f"- Address: {a['streetAddress']}, {a['addressLocality']}, {a['addressRegion']} {a['postalCode']} (parking right outside)\n"
         f"- Areas served: {', '.join(x.split(',')[0] for x in S['areaServed'])}\n"
-        f"- Phone: {S['phoneDisplay']}\n- Hours: Tue-Fri 8 am-5 pm; every other Sat 8 am-3 pm (call to confirm); closed Sun, Mon\n"
-        f"- New-patient visit $99 (exam, cleaning, 4 digital X-rays); emergency exam $59\n"
+        f"- Phone: {S['phoneDisplay']}\n- Hours: Mon-Thu 9 am-5 pm; every other Sat 9 am-3 pm (call to confirm); closed Fri, Sun\n"
+        f"- New-patient visit $99 for patients without dental insurance (exam, cleaning, 4 digital X-rays); emergency exam $59\n"
         f"- Dentists: " + "; ".join(f"{d['name']} ({d['focus'].lower()})" for d in S["dentists"]) + "\n"
         f"- Book online: {URL}/#book\n")
     (OUT / "llms.txt").write_text(

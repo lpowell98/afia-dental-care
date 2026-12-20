@@ -3,7 +3,7 @@
 ## Core topics
 1. Dentist in West Roxbury, MA -> / (live)
 2. ~~Dental implants~~ removed Nov 29, 2026 (not offered); /dental-implants/ 301 -> /restorative-dentistry/
-3. Invisalign in West Roxbury -> /invisalign/ (live)
+3. Invisalign in West Roxbury -> /invisalign/ (live, marked Coming soon Dec 19, 2026: not offered yet)
 4. Emergency dentist in West Roxbury -> /dental-emergencies/ (live)
 5. Pediatric dentist in West Roxbury -> /pediatric-dentistry/ (live)
 

@@ -9,7 +9,7 @@
   setTimeout(function(){els.forEach(show)},2500);
 
   /* open-now status from real hours, Boston time */
-  var H={0:null,1:null,2:[8,17],3:[8,17],4:[8,17],5:[8,17],6:[8,15]};
+  var H={0:null,1:[9,17],2:[9,17],3:[9,17],4:[9,17],5:null,6:[9,15]};
   var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
   function fmt(h){return (h>12?h-12:h)+(h>=12?' pm':' am')}
   function tick(){
@@ -81,7 +81,8 @@
     promo.addEventListener('close',function(){try{localStorage.setItem(KEY,String(Date.now()))}catch(e){}});
     promo.querySelector('.promo-x').addEventListener('click',closePromo);
     promo.addEventListener('click',function(e){var r=promo.getBoundingClientRect(),out=e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom;if((e.target===promo&&out)||e.target.closest('a'))closePromo()});
-    if(Date.now()-seen>7*864e5){setTimeout(function(){if(!document.querySelector('dialog[open]'))promo.showModal()},4000)}
+    /* phones: small bar along the bottom instead of a full-screen popup (Dec 19, 2026) */
+    if(Date.now()-seen>7*864e5){setTimeout(function(){if(document.querySelector('dialog[open]'))return;if(matchMedia('(max-width:720px)').matches){promo.classList.add('promo-sm');promo.show();promo.querySelector('.promo-x').blur()}else promo.showModal()},4000)}
   }
 
   /* contact map: Google Maps loads only when the visitor taps "Show map" (no Google cookies before that) */

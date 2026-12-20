@@ -10,11 +10,12 @@ CALL = '<a href="tel:+16173254100">(617) 325-4100</a>'
 SERVICES = [
 {
  "slug": "invisalign",
+ "soon": True,
  "name": "Invisalign®",
  "title": "Invisalign in West Roxbury, MA | Afia Dental",
- "desc": "Straighten your teeth with Invisalign® clear aligners in West Roxbury, MA. Discreet, removable and comfortable, for adults and teens. Call (617) 325-4100.",
+ "desc": "Invisalign® clear aligners are coming soon to Afia Dental in West Roxbury, MA. Discreet, removable and comfortable. Call (617) 325-4100 to ask.",
  "img": "invisalign", "alt": "Patient holding a clear aligner as her dentist explains",
- "lead": "Invisalign® straightens teeth with a series of nearly invisible, removable trays instead of metal brackets and wires. It treats crowding, gaps and many bite problems, and fits into your daily routine.",
+ "lead": "<strong>Coming soon.</strong> We’re not offering Invisalign® just yet. Call us to ask when it will be available.<br><br>Invisalign® straightens teeth with a series of nearly invisible, removable trays instead of metal brackets and wires. It treats crowding, gaps and many bite problems, and fits into your daily routine.",
  "sections": [
   ("How Invisalign® works", """
 <p>Treatment starts with a consultation. Your dentist checks your teeth and talks through your goals. We take digital scans (no messy impressions) and build a 3D plan that shows how your teeth will move, step by step.</p>
@@ -35,7 +36,7 @@ SERVICES = [
   ("How much does Invisalign cost in West Roxbury?", "It depends on how complex your case is and how long treatment takes. You’ll get a clear estimate at your consultation, and we’ll review insurance and monthly payment options."),
   ("How long does Invisalign take?", "Most cases take 6 to 12&nbsp;months. Simple cases can be faster; complex ones take longer. We’ll give you a personal timeline at your first visit."),
   ("Can Invisalign fix overbites, gaps or crowded teeth?", "Yes, for mild to moderate crowding, spacing and many bite problems. If another treatment would work better for you, we’ll tell you."),
-  ("Do you treat teens with Invisalign?", "Yes. Invisalign Teen includes features that help track wear time, which is useful for younger patients."),
+  ("Will you treat teens with Invisalign?", "Yes, once Invisalign is available here. Invisalign Teen includes features that help track wear time, which is useful for younger patients."),
   ("Can I take my aligners out to eat?", "Yes. Take them out to eat and drink anything other than water, then brush and put them back in."),
   ("Will insurance cover Invisalign?", "Many plans include partial orthodontic coverage that can apply to Invisalign. We’ll check your benefits, and we offer financing if you don’t have coverage."),
  ],
@@ -45,9 +46,9 @@ SERVICES = [
  "slug": "cosmetic-dentistry",
  "name": "Cosmetic dentistry",
  "title": "Cosmetic Dentistry in West Roxbury, MA | Afia Dental",
- "desc": "Teeth whitening, veneers, bonding, Invisalign® and natural-looking crowns in West Roxbury, MA. A small touch-up or a full smile makeover, planned around you.",
+ "desc": "Teeth whitening, veneers, bonding and natural-looking crowns in West Roxbury, MA. A small touch-up or a full smile makeover, planned around you.",
  "img": "same-day-crowns", "alt": "Smiling patient as her dentist matches a tooth shade",
- "lead": "Want to love your smile again? We brighten, reshape and restore teeth with natural-looking results, from professional whitening and bonding to veneers, Invisalign® and all-ceramic crowns. Whether you want a small touch-up or a full makeover, we plan it around your goals.",
+ "lead": "Want to love your smile again? We brighten, reshape and restore teeth with natural-looking results, from professional whitening and bonding to veneers and all-ceramic crowns. Whether you want a small touch-up or a full makeover, we plan it around your goals.",
  "sections": [
   ("When to consider cosmetic dentistry", """
 <p>Some patients want to feel confident for a wedding or graduation; others are simply ready for a smile they like every day. Cosmetic treatment can fix stains that home whitening won’t lift, close gaps, repair chips and worn enamel, and even out crooked or uneven teeth.</p>"""),
@@ -59,7 +60,7 @@ SERVICES = [
 <li><strong>Teeth whitening.</strong> Professional whitening in the office for fast results, or custom take-home trays.</li>
 <li><strong>Enamel shaping.</strong> Smooths uneven edges and small flaws, usually without numbing.</li>
 <li><strong>Gum reshaping.</strong> Balances a “gummy” smile by showing more of your natural teeth.</li>
-<li><strong>Invisalign®.</strong> Clear aligners to straighten teeth. See <a href="/invisalign/">Invisalign</a>.</li>
+<li><strong>Invisalign® (coming soon).</strong> Clear aligners to straighten teeth. See <a href="/invisalign/">Invisalign</a>.</li>
 </ul>"""),
   ("Benefits beyond looks", """
 <p>A smile you’re happy with makes it easier to laugh, talk and have your picture taken. Many cosmetic treatments help function too: bonding can reduce sensitivity, crowns strengthen weak teeth, and straighter teeth are easier to keep clean.</p>"""),
@@ -67,12 +68,12 @@ SERVICES = [
 <p>Brush and floss as usual, and if you’re due for a cleaning, it’s best to do that first, since healthy teeth and gums are the right base for cosmetic work. Think about what you’d like to change. Some patients bring a photo of their younger smile; others just want to feel better in pictures. At your consultation, your dentist walks through the options, timelines and costs and answers your questions.</p>"""),
  ],
  "faqs": [
-  ("How long do cosmetic treatments take?", "Whitening can be done in one visit. Veneers take a few weeks, and Invisalign® takes months. We’ll tell you the timeline for your plan at your consultation."),
+  ("How long do cosmetic treatments take?", "Whitening can be done in one visit. Veneers take a few weeks. We’ll tell you the timeline for your plan at your consultation."),
   ("Do cosmetic treatments hurt?", "Most are comfortable and minimally invasive. We use gentle techniques and numbing when needed."),
   ("How long does professional whitening last?", "Usually 6&nbsp;months to 2&nbsp;years, depending on habits. Brushing, flossing, limiting coffee, tea and red wine, and regular cleanings help it last."),
   ("What types of crowns do you offer?", "Porcelain, ceramic, resin and metal. Porcelain and ceramic blend in best; metal is very durable for back teeth. We’ll recommend the best fit for your smile and budget."),
-  ("What if I don’t have insurance?", "We accept major credit cards and offer financing and payment plans for veneers, whitening, Invisalign and other treatments."),
-  ("Do you offer cosmetic care for teens?", "Yes. Teens often come in for Invisalign, bonding or whitening, for example before graduation."),
+  ("What if I don’t have insurance?", "We accept major credit cards and offer financing and payment plans for veneers, whitening and other treatments."),
+  ("Do you offer cosmetic care for teens?", "Yes. Teens often come in for bonding or whitening, for example before graduation."),
  ],
  "related": ["invisalign", "dental-crowns-and-bridges", "restorative-dentistry"],
 },
@@ -175,9 +176,9 @@ SERVICES = [
  "slug": "dental-check-ups",
  "name": "Check-ups & cleanings",
  "title": "Dental Check-ups in West Roxbury, MA | Afia Dental",
- "desc": "Dental check-ups and cleanings in West Roxbury, MA: exam, professional cleaning, oral cancer screening and digital X-rays. New patients $99. Book online.",
+ "desc": "Dental check-ups and cleanings in West Roxbury, MA: exam, professional cleaning, oral cancer screening and digital X-rays. $99 for new patients without insurance. Book online.",
  "img": "cleanings", "alt": "Smiling patient with her hygienist and dentist during a check-up",
- "lead": "Regular check-ups are the foundation of a healthy smile. Whether it’s your first visit or your first in a while, a routine exam catches small problems before they grow, and a professional cleaning keeps your teeth and gums healthy between visits. New patients start with a <strong>$99 visit</strong>: exam, cleaning and 4 digital X-rays.",
+ "lead": "Regular check-ups are the foundation of a healthy smile. Whether it’s your first visit or your first in a while, a routine exam catches small problems before they grow, and a professional cleaning keeps your teeth and gums healthy between visits. New patients without dental insurance start with a <strong>$99 visit</strong>: exam, cleaning and 4 digital X-rays.",
  "sections": [
   ("The exam", """
 <p>We start by talking about your dental history, medications, health conditions, allergies and any worries you have. Being open with us helps us care for you well. Then we examine your teeth, gums and bite for decay, sores, gum recession and gum pockets, which can be an early sign of gum disease. Every check-up includes an oral cancer screening.</p>"""),
@@ -188,7 +189,7 @@ SERVICES = [
  ],
  "faqs": [
   ("How often should I come in?", "Every six months for most people. Waiting longer gives plaque time to harden into tartar, which can lead to cavities and gum disease."),
-  ("What does the $99 new-patient visit include?", "A full exam, a professional cleaning and 4 digital X-rays."),
+  ("What does the $99 new-patient visit include?", "A full exam, a professional cleaning and 4 digital X-rays. It’s for new patients without dental insurance."),
   ("What’s the difference between a check-up and a dental exam?", "They overlap. A full exam, usually at your first visit, also checks your head and neck and gives us a complete picture of your mouth."),
   ("Why do I need X-rays?", "They show decay, infection and bone problems below the gumline and between teeth that we can’t see in the mirror."),
   ("What if it’s been years since my last visit?", "That’s common and nothing to be embarrassed about. We’ll start where you are and make a plan together."),
@@ -256,7 +257,7 @@ SERVICES = [
   ("When should my child first see a dentist?", "By age one, or within six months of the first tooth coming in."),
   ("Do you see children for emergencies?", "Yes. Call (617) 325-4100 for toothaches, chipped teeth or injuries and we’ll do our best to see your child the same day."),
   ("Do you accept insurance for kids’ visits?", "Yes, we work with many insurance plans and offer flexible payment options for families without coverage."),
-  ("Is the office easy to get to with kids?", "Yes. The office is in the Ingleside Mall on VFW Parkway, with on-site parking and elevator access."),
+  ("Is the office easy to get to with kids?", "Yes. The office is at 1208B VFW Parkway, with parking right outside and elevator access."),
   ("Can I stay with my child during the visit?", "Yes. Parents stay involved and informed, and we explain each step to you and your child as we go."),
   ("What if my child is nervous?", "We go at your child’s pace, using kid-friendly words to explain each step, show it, then do it. If extra help is needed, nitrous oxide (laughing gas) gives mild relaxation that wears off quickly."),
  ],
@@ -291,7 +292,7 @@ SERVICES = [
   ("Do you offer same-day emergency care?", "Yes. We set aside time every day for emergencies. Call (617) 325-4100 and we’ll do our best to see you today."),
   ("How much is an emergency visit?", "The emergency exam is $59. Treatment costs depend on the problem, and you’ll get a clear estimate before we begin."),
   ("What should I do if a tooth gets knocked out?", "Hold it by the crown, not the root, rinse it gently and keep it in milk or saliva. Call (617) 325-4100 and come in right away. Don’t put a child’s baby tooth back in; call us for instructions."),
-  ("What if it happens when you’re closed?", "We’re open Tuesday to Friday 8–5, and every other Saturday 8–3 (call to confirm). Outside those hours, call us when we open. If you have trouble breathing or swallowing, or swelling spreading toward your eye or neck, call 911 or go to the nearest emergency room."),
+  ("What if it happens when you’re closed?", "We’re open Monday to Thursday 9–5, and every other Saturday 9–3 (call to confirm). Outside those hours, call us when we open. If you have trouble breathing or swallowing, or swelling spreading toward your eye or neck, call 911 or go to the nearest emergency room."),
  ],
  "related": ["tooth-extraction", "dental-crowns-and-bridges", "pediatric-dentistry"],
 },

@@ -9,8 +9,8 @@
 - Service area: West Roxbury and Boston, MA; nearby areas named on the site (Lans confirmed Nov 16, 2026): Roslindale, Dedham, Needham, Hyde Park
 - Phone (one number, same everywhere): (617) 325-4100
 - Email: info@afiadentalcare.com
-- Address: 1208B VFW Parkway, Suite 307 (Ingleside Mall), West Roxbury, MA 02132
-- Hours (Dec 13, 2026): Tue–Fri 8 am–5 pm; every other Sat 8 am–3 pm (call to confirm); closed Sun, Mon. Schema lists Tue–Fri only, since it can't express alternate Saturdays.
+- Address: 1208B VFW Parkway, Suite 307 (parking right outside), West Roxbury, MA 02132
+- Hours (Dec 19, 2026): Mon–Thu 9 am–5 pm; every other Sat 9 am–3 pm (call to confirm); closed Fri, Sun. Schema lists Mon–Thu only, since it can't express alternate Saturdays.
 - Booking: Simplifeye self-scheduler (widget key IrHKYGy15IWvHMTRuLTQFkmMl23qGrJ). No booking forms on the site (HIPAA).
 
 ## Dentists (as shown on the site)
@@ -20,7 +20,7 @@
 - Placeholder card "New dentist joining soon" (img/dr-new.webp) on Our team and the homepage; replace when the new dentist is confirmed (not in site.json/schema)
 
 ## Verifiable facts to state exactly (client confirmed Nov 2026)
-- New-patient special $99 (exam, cleaning, four digital X-rays, oral cancer screening; terms in tools/build.py PROMO_TERMS); emergency exam $59
+- New-patient special $99, for new patients without dental insurance (exam, cleaning, four digital X-rays, oral cancer screening; terms in tools/build.py PROMO_TERMS); emergency exam $59
 - Insurance wording: "We gladly accept most dental insurance plans, including but not limited to:" MassHealth, Delta Dental, Blue Cross Blue Shield, Cigna, UnitedHealthcare, Aetna, Altus Dental, Dominion National. "Please call us for more details." (Lans, Nov 29, 2026; no PPO wording, no MetLife)
 - Google: 4.7 stars, 99 reviews (Parkway Dental listing, to be renamed). Homepage reviews section removed Nov 29, 2026 until real reviews come in (saved in seo/reviews-section-on-hold.html)
 
